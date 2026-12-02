@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Software Installation Request">5069de428e9743ec86f6f188a4ac2e40</catalog_item>
+        <catalog_variable>IO:6cbc89d6af694f558ea66e0df3ce79fa</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:31</sys_created_on>
+        <sys_id>73d3eb238181402fa5348e44b55fe7ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>version_required</sys_name>
+        <sys_package display_value="Software Installation Request Automation" source="x_2219730_softwa_0">529204ef83301350340256d6feaad3e9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_73d3eb238181402fa5348e44b55fe7ad</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:31</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Require Version for Critical Urgency">642577ec3e214743beac890339e28da5</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>version_required</variable>
+        <variable_set/>
+        <visible>ignore</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=73d3eb238181402fa5348e44b55fe7ad"/>
+</record_update>
