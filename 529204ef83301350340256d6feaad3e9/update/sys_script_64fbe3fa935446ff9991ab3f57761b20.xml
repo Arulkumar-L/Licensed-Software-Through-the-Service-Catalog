@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>sc_task</collection>
+        <condition>current.request_item.cat_item.name == 'Software Installation Request' &amp;&amp; current.state.changesTo(3)</condition>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Create Incident on License Shortage</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+    var grIncident = new GlideRecord('incident');
+    grIncident.initialize();
+
+    var callerId = (current.request && current.request.requested_for)
+      ? current.request.requested_for
+      : (current.request_item && current.request_item.request && current.request_item.request.requested_for
+        ? current.request_item.request.requested_for
+        : (current.request_item && current.request_item.variables ? current.request_item.variables.requested_for : ''));
+
+    grIncident.setValue('caller_id', callerId);
+
+    var softwareName = (current.request_item && current.request_item.variables && current.request_item.variables.software_name)
+      ? current.request_item.variables.software_name
+      : 'Requested Software';
+
+    grIncident.setValue('short_description', 'License unavailable for ' + softwareName);
+    grIncident.setValue('description', 'Software installation task ' + current.number + ' placed On Hold due to license shortage.');
+
+    var grGroup = new GlideRecord('sys_user_group');
+    if (grGroup.get('name', 'Software Support')) {
+      grIncident.setValue('assignment_group', grGroup.getUniqueValue());
+    }
+
+    grIncident.setValue('priority', 3);
+    var incSysId = grIncident.insert();
+
+    if (incSysId) {
+      var incRec = new GlideRecord('incident');
+      if (incRec.get(incSysId)) {
+        current.work_notes = 'Created Incident ' + incRec.getValue('number') + ' due to license shortage.';
+        current.setWorkflow(false);
+        current.update();
+      }
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>64fbe3fa935446ff9991ab3f57761b20</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create Incident on License Shortage</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Software Installation Request Automation" source="x_2219730_softwa_0">529204ef83301350340256d6feaad3e9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name>sys_script_64fbe3fa935446ff9991ab3f57761b20</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:32</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=64fbe3fa935446ff9991ab3f57761b20"/>
+</record_update>

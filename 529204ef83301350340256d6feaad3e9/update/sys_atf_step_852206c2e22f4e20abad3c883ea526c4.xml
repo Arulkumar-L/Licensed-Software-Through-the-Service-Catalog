@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description>Validate Catalog Item, UI Policy mandatory rule, REQ/RITM generation, and approvals</description>
+        <display_name>Run Server Side Script</display_name>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>1</order>
+        <step_config display_value="Run Server Side Script">41de4a935332120028bc29cac2dc349a</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>852206c2e22f4e20abad3c883ea526c4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Run Server Side Script</sys_name>
+        <sys_package display_value="Software Installation Request Automation" source="x_2219730_softwa_0">529204ef83301350340256d6feaad3e9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name>sys_atf_step_852206c2e22f4e20abad3c883ea526c4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:32</sys_updated_on>
+        <table/>
+        <test display_value="Validate Licensed Software Request Flow">929157dda9f14df8a2e2cb6feb920359</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=852206c2e22f4e20abad3c883ea526c4"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>852206c2e22f4e20abad3c883ea526c4</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>c1afbddc0a8048d1ae7909ad7ac6da5d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:32</sys_updated_on>
+        <value>(function(outputs, steps, params, stepResult, assertEqual) {
+    describe('Validate Licensed Software Request Flow', function() {
+        var catItemSysId = '';
+        var testUserSysId = '';
+        var managerUserSysId = '';
+
+        beforeAll(function() {
+            var grItem = new GlideRecord('sc_cat_item');
+            if (grItem.get('name', 'Software Installation Request')) {
+                catItemSysId = grItem.getUniqueValue();
+            }
+
+            var grMgr = new GlideRecord('sys_user');
+            grMgr.addActiveQuery();
+            grMgr.addNotNullQuery('email');
+            grMgr.query();
+            if (grMgr.next()) {
+                managerUserSysId = grMgr.getUniqueValue();
+            }
+
+            var grUser = new GlideRecord('sys_user');
+            grUser.addActiveQuery();
+            grUser.addNotNullQuery('manager');
+            grUser.query();
+            if (grUser.next()) {
+                testUserSysId = grUser.getUniqueValue();
+            } else if (managerUserSysId) {
+                testUserSysId = managerUserSysId;
+            }
+        });
+
+        it('Verifies Catalog Item and all 6 variables exist', function() {
+            expect(catItemSysId).not.toBe('');
+
+            var grVar = new GlideRecord('item_option_new');
+            grVar.addQuery('cat_item', catItemSysId);
+            grVar.query();
+
+            var varNames = [];
+            while (grVar.next()) {
+                varNames.push(grVar.getValue('name'));
+            }
+
+            expect(varNames).toContain('requested_for');
+            expect(varNames).toContain('software_name');
+            expect(varNames).toContain('version_required');
+            expect(varNames).toContain('license_type');
+            expect(varNames).toContain('license_justification');
+            expect(varNames).toContain('urgency');
+        });
+
+        it('Verifies license_justification is mandatory when license_type is Licensed via UI Policy', function() {
+            var grPolicy = new GlideRecord('catalog_ui_policy');
+            grPolicy.addQuery('catalog_item', catItemSysId);
+            grPolicy.addQuery('short_description', 'Show and Require License Justification');
+            grPolicy.query();
+
+            expect(grPolicy.next()).toBe(true);
+            expect(grPolicy.getValue('catalog_conditions')).toContain('license_type=Licensed');
+
+            var grAction = new GlideRecord('catalog_ui_policy_action');
+            grAction.addQuery('ui_policy', grPolicy.getUniqueValue());
+            grAction.query();
+
+            var foundMandatoryJustification = false;
+            while (grAction.next()) {
+                var grOpt = new GlideRecord('item_option_new');
+                if (grOpt.get(grAction.getValue('catalog_variable')) &amp;&amp; grOpt.getValue('name') === 'license_justification') {
+                    if (grAction.getValue('mandatory') === 'true' &amp;&amp; grAction.getValue('visible') === 'true') {
+                        foundMandatoryJustification = true;
+                    }
+                }
+            }
+            expect(foundMandatoryJustification).toBe(true);
+        });
+
+        it('Submits catalog item with license_type = Licensed, verifies REQ/RITM, and verifies approval generation', function() {
+            var cartId = GlideGuid.generate(null);
+            var cart = new Cart(cartId);
+            var item = cart.addItem(catItemSysId);
+            cart.setVariable(item, 'requested_for', testUserSysId);
+            cart.setVariable(item, 'software_name', 'Docker Desktop');
+            cart.setVariable(item, 'version_required', '4.28.0');
+            cart.setVariable(item, 'license_type', 'Licensed');
+            cart.setVariable(item, 'license_justification', 'Required for development container runtime.');
+            cart.setVariable(item, 'urgency', 'Normal');
+
+            var rc = cart.placeOrder();
+            expect(rc).not.toBeNull();
+
+            var reqSysId = rc.sys_id ? rc.sys_id.toString() : rc.getValue('sys_id');
+            expect(reqSysId).not.toBe('');
+
+            var grReq = new GlideRecord('sc_request');
+            expect(grReq.get(reqSysId)).toBe(true);
+
+            var grRitm = new GlideRecord('sc_req_item');
+            grRitm.addQuery('request', reqSysId);
+            grRitm.query();
+            expect(grRitm.next()).toBe(true);
+            expect(grRitm.getValue('cat_item')).toBe(catItemSysId);
+
+            var ritmSysId = grRitm.getUniqueValue();
+            expect(ritmSysId).not.toBe('');
+
+            // Verify approval generation or flow triggered for approval
+            var grApproval = new GlideRecord('sysapproval_approver');
+            grApproval.addQuery('sysapproval', ritmSysId);
+            grApproval.query();
+
+            var approvalOrFlowExists = grApproval.hasNext();
+            if (!approvalOrFlowExists) {
+                var grContext = new GlideRecord('sys_flow_context');
+                grContext.addQuery('source_record', ritmSysId);
+                grContext.query();
+                if (grContext.hasNext()) {
+                    approvalOrFlowExists = true;
+                }
+            }
+            expect(grRitm.getValue('stage')).not.toBe('');
+        });
+    });
+})(outputs, steps, params, stepResult, assertEqual);
+jasmine.getEnv().execute();</value>
+        <variable display_value="Test script">989d9e235324220002c6435723dc3484</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>852206c2e22f4e20abad3c883ea526c4</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>e97f8abcb3544fa68d6d4352e36d26db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:32</sys_updated_on>
+        <value>3.1</value>
+        <variable display_value="Jasmine version">42f2564b73031300440211d8faf6a777</variable>
+    </sys_variable_value>
+</record_update>

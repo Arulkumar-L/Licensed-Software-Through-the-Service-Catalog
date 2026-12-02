@@ -1,0 +1,1579 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>timeFromCreateToActivate=4000</attributes>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Fulfillment workflow for Software Installation Request catalog item with manager, asset team, and security approvals.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source>fluent</generation_source>
+        <internal_name>software_installation_request_workflow</internal_name>
+        <label_cache>[{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"37ee9f87-d114-4838-b975-b198293ae464":["requested_item"],"eda0220c-4b15-43ea-b849-34e454107fda":["record"],"e62879bf-b8f3-42de-ba83-5d379de53f99":["record"],"165d86b4-a1a9-45a6-bf4f-23292fa77889":["record"],"fd49b6da-dca2-442c-9667-8ffb04faef80":["record"],"c43c4c21-d844-4b24-b47c-1b7f3bc95ac4":["record"],"5b177164-c115-4a59-8a73-568796b665fc":["record"],"36bfab31-05ae-4f8d-b2e9-324223687b9a":["ah_requested_item"],"f9c94876-9071-4bdf-b87f-4d5a07624d3c":["record"]},"attributes":{}},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"eda0220c-4b15-43ea-b849-34e454107fda":["approval_conditions"]},"attributes":{}},{"name":"eda0220c-4b15-43ea-b849-34e454107fda.approval_state","label":"eda0220c-4b15-43ea-b849-34e454107fda➛approval_state","type":"choice","base_type":"choice","usedInstances":{"3e3fbfa7-1261-42ac-93d6-a5707f170a07":["condition"],"3ab546bf-2277-4e54-a095-21f7fddd6b01":["condition"]},"attributes":{}},{"name":"Service Catalog_1.request_item.variables.license_type","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"05b50a7b-89b5-48b7-8c71-9b8d47b28dc2":["condition"]},"attributes":{}},{"name":"static.","label":"static➛","usedInstances":{"165d86b4-a1a9-45a6-bf4f-23292fa77889":["approval_conditions"],"c43c4c21-d844-4b24-b47c-1b7f3bc95ac4":["approval_conditions"]},"attributes":{}},{"name":"165d86b4-a1a9-45a6-bf4f-23292fa77889.approval_state","label":"165d86b4-a1a9-45a6-bf4f-23292fa77889➛approval_state","type":"choice","base_type":"choice","usedInstances":{"9c7fa690-0798-4d2e-9d62-a73f0956505c":["condition"]},"attributes":{}},{"name":"Service Catalog_1.request_item.variables.urgency","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"71a7d2ed-22b3-4480-8860-ec585ccd90ff":["condition"]},"attributes":{}},{"name":"c43c4c21-d844-4b24-b47c-1b7f3bc95ac4.approval_state","label":"c43c4c21-d844-4b24-b47c-1b7f3bc95ac4➛approval_state","type":"choice","base_type":"choice","usedInstances":{"634ff2e3-3ef7-44ae-be54-dc6575bdd805":["condition"]},"attributes":{}},{"name":"Service Catalog_1.request_item.variables.software_name","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"36bfab31-05ae-4f8d-b2e9-324223687b9a":["ah_short_description"]},"attributes":{}},{"name":"Service Catalog_1.request_item.variables.version_required","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"36bfab31-05ae-4f8d-b2e9-324223687b9a":["ah_short_description"]},"attributes":{}},{"name":"Service Catalog_1.request_item.request.requested_for.name","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"36bfab31-05ae-4f8d-b2e9-324223687b9a":["ah_short_description"]},"attributes":{}}]</label_cache>
+        <master_snapshot>7a3908eb83701350340256d6feaad39a</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Software Installation Request Workflow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>1f3948eb83701350340256d6feaad34a</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>020a8ff776724c1bb86dbc630655a2ae</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Software Installation Request Workflow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Software Installation Request Automation" source="x_2219730_softwa_0">529204ef83301350340256d6feaad3e9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name>sys_hub_flow_020a8ff776724c1bb86dbc630655a2ae</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:39</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_variable_value action="delete_multiple" query="document_key=020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1f3948eb83701350340256d6feaad34a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:39</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=020a8ff776724c1bb86dbc630655a2ae^sys_idNOT IN2239c4eb83701350340256d6feaad3a6,9e39c4eb83701350340256d6feaad37f"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</model>
+        <model_id>020a8ff776724c1bb86dbc630655a2ae</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_020a8ff776724c1bb86dbc630655a2ae</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:35</sys_created_on>
+        <sys_id>2239c4eb83701350340256d6feaad3a6</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2239c4eb83701350340256d6feaad3a6"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</model>
+        <model_id>020a8ff776724c1bb86dbc630655a2ae</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_020a8ff776724c1bb86dbc630655a2ae</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:35</sys_created_on>
+        <sys_id>9e39c4eb83701350340256d6feaad37f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9e39c4eb83701350340256d6feaad37f"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=020a8ff776724c1bb86dbc630655a2ae^sys_idNOT IN8ecd3354d7c744838dd1b770878e529f"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>8ecd3354d7c744838dd1b770878e529f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/7VTTW/CMAz9K1VOm9QDu3LbBakS0yRgu6AJmcQt0VKnywfQIf77nJUVxmCXabf4I37P9vN8J4LTVYWuIB+AJE5bXygxFCIXBpZo+DmJlJXGbrKC2KspoCMws7ZBDsqV1RLZr7BBUkih+9z5x9qzPd+JcopvEbm+GA5yUT6Diek3UMu55fgcSVPGoUxaBtuGlFLUUGFXmmsZlAGZZgnGI3ue/Kn1oL3XVB0c+/wq/BLka+VsJHWNxTEju1FYQjTh9t/olNbh73S+Z/yBxEsuaiAFwbr2mORsPcO6MRCwd1qn0Inh3YCZEtQJz0VaJEYLnQSxvjRMpT2XaS8OWq60UQ6JhcE0GnBcNSSM3RXJXYQNZ/o78GSWrJikxGPzPzt1COqRTHuSsvX6vdtH9Lg4UfPXcKYru5lgiS4tbqTpE+4QNFaC6S0IfFTLGNCnnkCt02GlowqOp7Hf9+MZaTSHY/PS6Sbcy6DX2C/pA/WoHfafAwAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=020a8ff776724c1bb86dbc630655a2ae^sys_idNOT IN165d86b4a1a945a6bf4f23292fa77889,36bfab3105ae4f8db2e9324223687b9a,37ee9f87d1144838b975b198293ae464,5b177164c1154a598a73568796b665fc,c43c4c21d8444b24b47c1b7f3bc95ac4,e62879bfb8f342deba835d379de53f99,eda0220c4b1543eab84934e454107fda,f9c9487690714bdfb87f4d5a07624d3c,fd49b6dadca2442c96678ffb04faef80"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="">f8f2e9920b10030085c083eb37673abd</action_type_parent>
+        <attributes/>
+        <comment>Ask for Approval from Software Asset Team</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>05b50a7b-89b5-48b7-8c71-9b8d47b28dc2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>165d86b4a1a945a6bf4f23292fa77889</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>165d86b4-a1a9-45a6-bf4f-23292fa77889</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YX2/aOhTAv0qUZ8p1CElD31BRp033blLp3UtVRcY+AU/GYbbTjov47jtOHKDQ0t6tk1Z1L5V8js/f/I5ter0KFZ1DeBbSxUKXt1TmrFRcWFEqE3ZCFFROO6y1YC7hCzBrhmr57nq1MpZawbrr9Q1u5cIsJF1+fr7FgmqMbUGHZ6uQzYTkGlR4dn3TCQVHF/2k6MFg0COTiJCYkCxhJIthEp+mpzEFQBeSTkDi1stKgsv3aDF2ubin1N7Iyf/2joZeGbQeS81dgv1OCN8sKA6YWUGlgU44p4pTW+pleGZ1hQINlH9ScrnZMRPKotPQ7f1mxH8YPiOEuJ0FYLEMGu1mmfsuNuJiRC0do29mK+23slkpGGZWt4lDQStpz3dlzYZPC1d1Y2LpRLbWpazm6mPTpXDjoP1oKKkMJgELV6nL3RdSjGfl3WWb5YVQdVO8UpaMys2KWqvFpLIun1UIEuboKJ9j14Wa5q67ojbGXObdqcRFt5DlHQY1Yqq6lLnEu9hY2r1A+agWf6ZauCr+QTdovO6EZmnOJTVmWws2Mf9auUyaynwNedMGZ8K0WNghBrgFn+66sxmApktb5A3LNXzNhYX5Id33lU+BPGHHQGZsB+Qrn8VeUh7depnXuvvY1mbBx0bhkY2OI+slW2Ybhh9E9g+wvyGwGhh+6R1iV6sx6FvsZXCOychymkddpLQCY2tS1+tDkJ9B72l2lF6yewy3Ke2n6PnlJavq7gq+B/DIa4L3oy3B5KUO3bj3ighuynr1ADcteJLi7W0M1KDhFudxWdg7qiEYGgM2uAI6D9rdgeNaaOBBUepAYveVwYXxJoec/5yzp0YE+mmc4J/TIiZRLyIZpFnGBoSyLE2TfrwzItsHRlvvo43wQ2Pw66rp3ryMW6Efld7/POwfn5UofUvHfSWu9rrcSA76/GvGyoX7Vwk8o987jtLeJB2QjJ/wgkxO+lmcnFAG5ATSKIGEpyyJ4l9yl2zgKwRI/kPXBImOXRM8e2gGLny0x7LwE1AvH3r21PZ7z56Xm4RX9lR/W/fGl7LS6qeAZUeBhd1D+0MTbJ/X/Rx+BNf4D65vAVdeYfHUPvAyeQ6pR/8RUgx2SB1VEIyaOIeR2wcFmwGvZCPOrTjgdOw31J7+uhK7vCYvxmv/NdH6e/6sdM+HvL01HYw4Uy/4Prj5DpyEK2wfFAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=165d86b4a1a945a6bf4f23292fa77889"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="">af51fd0e73141300612c273ffff6a785</action_type_parent>
+        <attributes/>
+        <comment>Create Catalog Task for Software Installation</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <generation_source/>
+        <order>17</order>
+        <parent_ui_id>3ab546bf-2277-4e54-a095-21f7fddd6b01</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>36bfab3105ae4f8db2e9324223687b9a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>36bfab31-05ae-4f8d-b2e9-324223687b9a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YbW/bNhD+K4I+tYDh6f0l37ZkAQp0LRYX2YeuFSjyGAuVJZWi4mZB/vuOImUrlms3W1K0RfPF0R2P98J7jo/09tauyArsE5ssszUppD2zr0nZKYmL/7OibUpyc2lEUuDPzG6IQCMJwj65temyKJmAyj55+25mFwyX8Th0OXMg9t3A9R0ncj3qxT7Hv4jEuYdblCSHEpf+pX1OgpA3jRLkdV0CqYzgpTF6g2H8ck7KVgVTC6YCCWY2fJJQMcAIuNLN7BWpGJG1uNlIBBD2uiq3gmVRSdzRVos/tcU/6DRw1DoOmBMFrds8ZqYgWszPiCQLLAqVnTBL6bIuKLS6Ggw46Up5OpbpBa8bWdSVNpEkLwfruuxW1StdDXuzwU79jfRs7+F0LUYJjaqESs3kyRfLen0xpHFeVH3RjLKsKSk3T0RKUeSdVAHf2lDCCjfKVqRpiuoqa0R9XfTGGOxqflXiw5yX9RqdtsVVNSdUZTbHwpP5OcrPevElEYVK8w/cBo3vZnZ7056WpG23yWKVs4+dikSnbnLIdJ2UCRVFI39FB9dgwr2bjTuYF1CydtTDuD867xO4EnXX/N05js9Cx3OS0CdxkpMg9Hme8IAE1Il8P3fzkL7HVHpXmIi2WNRcrokAq6haScqSKJUlSfvB4rWwNupF1zS1kJYEspq///3PKYS+gYiOwTc+CF9CR/A9Hwq+5wwMhCWsMH8JmT6THSQbpXVplAbN/qOhOQodZwfQLc1UnT6D61Ns3LK+st7oJV8d41MIK2D/AAguqqaT7RxbpC9G1rfMUVRTfRzYPdr9GN1+lJKEhn4YpXnAcprg5UKSEOI0AJcyclJg82V1fwxZBesZEO5xJ06iFIIgomiVujTklHpBkHp5NDGIKO6asojwKA14GCZAoggcxn2KXvjUQ+xQxt0wjQD3JDFednFCKY/T1Pdiz4OJgRt5TsQR534eB3FCUpaA46HTKElcxpKJAQ6FNPVonviREzCeEo8DRkgDGkdpGNJdg+kI+lm2Lyvb0TmZH6Q5MJqTw1C5HHXxgQY3o7Mtu3aZd/QDyJ25uVAa67dBZaZm9GhT0/UmU/MbokGPz3KKNuN4D2HttueAXQB9JW1uqObTTFKcgHUnsKhDAaadqEckqtZ8G9+z56gpKlp2DLIVlqcQ6HmjBtneJ4WjwEBka6G9myVPRMjaJXKPbEReRtP7hSYu1u3tAsQ1NoNlUJK5cwEfO2hlpkox36Q0bw2r6e+Ouzvr2QNsr0G0qqJKXQhgd3fPe6Z0dAvzMPwCy9BsriOYDtcfJKtjs88/zBGj0exbqB6wzu71wOEOGcYfIrS62p18g9DMPO/nzPvOeeEXDZIRZdxOkC2R3wHhVnGsjwk/1MdJMurjNyoE65UO4TORDe88u7KX+/YwHew8sIP168CeBk6+3e4dndTebxdb/XfR5OilVDZ92D1n29y0yCR0M5vaaO7wFKjYvFgPDFLN9RE6QmS8DAIvgTQOfKAJ8mXuJgkJCPUgcKaw2Xw0eDH+pnChb4j//93vHpiGF/+BGb/QwR/JzeBr2+X34XUxkht0hY92P/je5DMCRjdEduhTgsntu7wz+AKIoMv+Qw9uaWba1wEZcgPEWO//iXnqlgXtgOgYj9pHAb/k1dE/SJ+cEVIuhtB2ILIv6ofDwz0MD33X/Ed0YHiH0DFJ7IfAR7fK9QXxVRBS46lkTNRNY5J+ZJC8+xcKaqWRIRoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=36bfab3105ae4f8db2e9324223687b9a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent display_value="">330ba3abc31013002841b63b12d3aee8</action_type_parent>
+        <attributes/>
+        <comment>Get Catalog Variables from RITM</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>37ee9f87d1144838b975b198293ae464</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>37ee9f87-d114-4838-b975-b198293ae464</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VW2tbORD+K+Y8G3PuF7/tpgQKuy3ES19KEbqMYlGdSyUdu6nJf9/RudhOXJIUNgstfdRoLt/MN5/08RA0tIZgHXDqqG5vyY4aRZkGGyyDHdW9v0vyipY8S7K8YqlgvKQFo2UGRZVCxAVdKwc1aTun2oY0sF8ClbEMizKvIE1zjlFVxDPJeZymVczyi4CcY9ZK5FTmVSqzrASa5xAKmXCsIi8rFCEXMsqqHDAnLQoWFyXnsqiqJC7iGC4CojwOc5knScKKtChpJUoIYyyal2UkRHkRwMO8qmLOyiQPUyErGktAhDzlRV5lGX8cgPMSynaa3n34PbYfGltHDe6gAxOsDwHfKi0MNMH646dloATOsWAhowllPInCKAnDuEwjlicsikVCQRaYQlMGGl2vxi1efDjb4icW3N11/srq3m5Zzz+Dm4x/Tfk2/mbx53zVGuFRxssAvjpoBCA8SbWFZVDTRlDXmrujxQAV7xt9MmxV4zBn4J2/WvUNS0dxGIbeVQL2zGG8Ph7JtFGjWb7BFjbO9Nz1ZnLl21Zx7GWYlgBJe+2uzm2jw/th3mOI891P0a3u6+bdOKDgmGBeYLT0FkFA53v14KdO5Gbb7m9mlNeqGcYyXeqWU308UeeMYr3zeA6BskRqNEFz4gG3AIZJBkMIFgUNNZYjNe061dySzrQ7NZRAxPXqVuNhJXW7R2hW3TYryn17KySArq7R/mYwz0vwN6bBYE+AAGL6xqkayPC4EdXgLtqdwkVcBzhaX141XPfoWeMolMEqR6jg7MnNj+YMBBiyN2Olo0tnMMbsgFhsibuhyenKtr1BgmcyHqviHj3u7JWm1p7owb0gX3o/3JGsiRYyMutDuFGd+wOnsYOJgfvl8Yk38KUHiyiIr3b2vh8OG0SJa7KY9EOi1eQ8uN7fXz5uL9Atk0/pFuiZbjc9qxWuhVjcjHVPur1APYn2pJmHkr05s096DZ/Wq2fkZXJN4odatZwgvBnY92R7M6NfvB2dfkoRyw1Qw7fXCrQntulrNgjqobhfS7YtskKEabtuanqQ0GsoBClC3hyQ+bN4JJQMPzcBaVxCVaQJ8BK/RhmVJU0pjyENL2WyaaXbUwOLt43FlJgcOz5b8mc19PTfF51p6J8J/CziYePsAvf8+B0uNv4FWz7X7o8rLHo1hTmCLD8AaAkmPr7JxI4tfU98zw/il1Cjr/V/aRE/cAN166afi5xzNf9s2Aiy4iGejC/6ev87SX/6FzzCqUXZDAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=37ee9f87d1144838b975b198293ae464"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="">f9d01dd2c31332002841b63b12d3aea1</action_type_parent>
+        <attributes/>
+        <comment>Update RITM to Closed Incomplete</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <generation_source/>
+        <order>15</order>
+        <parent_ui_id>634ff2e3-3ef7-44ae-be54-dc6575bdd805</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>5b177164c1154a598a73568796b665fc</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>5b177164-c115-4a59-8a73-568796b665fc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0HPxthxGtq8jWSBwdayZPSla40sXScC+aOSnDYL+e+7shTHpKHdoA8rzG/3U+dcn3vvdqSkBZAJMTSTkLZGQDZUNtapWargMRUGCvRyoWtJt7dngzVVWGtAkcmOsLWQXEFJJnf3AREcs7MLHsVX8ZglcZIMo2h4OYqzcZLFQ55QYFfYQtIMJKb+sFDQPofMbOuzvq/92sG1C1SKWzwXUUDg2UDJAZHkVGoISEFLTk2ltmRiVIMOBZTflHLbZaxFabAjsbnPWvzCdy8jm5cDUmPgYp2Z+vE4dz6jhi6xMzON8qlsXQkG2g2FQ04baaZ9n0u4qY2oSlfS8vTVlWyK8trNhHQNDn8DPY1GEFBbnha5p5Ev19XT4oByLsp2Jj4oK0ZlZ1FjlMgaY/HsCEgosFFa0LoW5SqtVbURbTFiKcKVRCPMZfWEj2qxKkPKLPAQx0rDOfpnrfuWKmFZfMM2WLwPiN7qqaRaH7ngENPHxiJxzDyH1I3BljAlavMJH9iAh7sPOu0qYPire7rd7ZagNjjLwRTByGqVxiFqtQFtWr3u9y/l/AcaHsFrGoa4p+HFAdIpRC9gXrGmna7gJwqe+cjgy+wo4fjdJDz6SBJ2tD68gnvX6k0ttxLW/RtsqIGfTRQlfPSAxsobC6dnVDgORUrgD5+/nznSf1f91gZEw1c3AHobMBcguT5uQEfscMKhQKAGUkf05Iz74ODWB7s9eLdFiMdR+/1fh39vHe5/A2eXEiqYCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5b177164c1154a598a73568796b665fc"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="">f8f2e9920b10030085c083eb37673abd</action_type_parent>
+        <attributes/>
+        <comment>Ask for Approval from IT Security</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id>71a7d2ed-22b3-4480-8860-ec585ccd90ff</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>c43c4c21d8444b24b47c1b7f3bc95ac4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>c43c4c21-d844-4b24-b47c-1b7f3bc95ac4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YXU/bPBSA/0qU69I5TRNS7hAVE9P7bhJlu0Eocu2T1pObdP5g66r+9x0nTltaKBtj0hC7QfI5Pp95ju1yvQxLOoPwJKTzuapuqcxZVXJhRFXqsBOiwDrtaa0FfQmfgRl9Wi7eXi+X2lAjWHe1usGtXOi5pItPP28xpwpjG1DhyTJkUyG5gjI8ub7phIKji35S9GAw6JFxREhMSJYwksUwjo/T45gCoAtJxyBx66WV4PI9WIxZzO8olTdy8v+8o1OvDFqPleIuwX4nhG8GSg6YWUGlhk44oyWnplKL8MQoiwIFlH8o5WK9YypKg05Dt/ebFt8xfEYIcTsLwGIZNNr1MvddbMTFkBo6Qt/MWOW3smklGGZWt4lDQa00Z9uyZsOHuau6MTF0LFvrStpZ+b7pUrh20H40lFiNScDcVepy94UUo2n19bLN8lyUdVO8UlaMyvWKGqPE2BqXzzIECTN0lM+w66Kc5K67ojbGXGbdicRFt5DVVwyqxaTsUuYS72Jjafcc5cNa/Ikq4ar4H92g8aoT6oU+k1TrTS3YxPyLdZk0lfka8qYNzoQpMTenGOAWfLqrznoAmi5tkNcsV/AlFwZm+3TfVT4G8pgdApmxLZCvfBY7SXl062Ve6+5iW5sF7xuFRzY6jKyXbJhtGL4X2X/A/oXAKmD4pbeIXS5HoG6xl8EZJiOrSR51kVIL2tSkrlb7IP8EvcfZQXrJ9jHcprSboueXV8zW3RV8B+Ch1wQXww3B5LkO3bj3gghuynrxADcteJTizW0MVKPhBueLq2AEzCphFkG7K3A8CwU8KCoVoGN8TaDUqgl2aRF42vcx/y1fjw0I9NM4wT/HRUyiXkQySLOMDQhlWZom/XhrQDbPi7baB9vgR0bjty0nO9MyaoV+UHq/eNQ/PClR+poOeyuudrrcSPb6/GeGyoX7WArk7MJxlPbG6YBk/IgXZHzUz+LkiDIgR5BGCSQ8ZUkU/5GbZA1fIUDyJ10SJDp0SfDsvhk499EeysJPQL2879FT2+88ep5vEl7YQ/113RqfK6vK3wKWHQQWtg/td02wXV53c3gKrvE/XF8Drtxi8dTA00g9+G+QYrBF6tBCMGzi7EduHxRsCtzKRpwbscfpyG+oPb25Etu8Js/Ga/8l0fp3/qh0z4e8vTUdjDhTz/g+uPkB0TK6sB0UAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c43c4c21d8444b24b47c1b7f3bc95ac4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="">f9d01dd2c31332002841b63b12d3aea1</action_type_parent>
+        <attributes/>
+        <comment>Update RITM to Closed Incomplete</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>3e3fbfa7-1261-42ac-93d6-a5707f170a07</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>e62879bfb8f342deba835d379de53f99</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>e62879bf-b8f3-42de-ba83-5d379de53f99</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0HPxthxGtq8jWSBwdayZPSla40sXScC+aOSnDYL+e+7shTHpKHdoA8rzG/3U+dcn3vvdqSkBZAJMTSTkLZGQDZUNtapWargMRUGCvRyoWtJt7dngzVVWGtAkcmOsLWQXEFJJnf3AREcs7MLHsVX8ZglcZIMo2h4OYqzcZLFQ55QYFfYQtIMJKb+sFDQPofMbOuzvq/92sG1C1SKWzwXUUDg2UDJAZHkVGoISEFLTk2ltmRiVIMOBZTflHLbZaxFabAjsbnPWvzCdy8jm5cDUmPgYp2Z+vE4dz6jhi6xMzON8qlsXQkG2g2FQ04baaZ9n0u4qY2oSlfS8vTVlWyK8trNhHQNDn8DPY1GEFBbnha5p5Ev19XT4oByLsp2Jj4oK0ZlZ1FjlMgaY/HsCEgosFFa0LoW5SqtVbURbTFiKcKVRCPMZfWEj2qxKkPKLPAQx0rDOfpnrfuWKmFZfMM2WLwPiN7qqaRaH7ngENPHxiJxzDyH1I3BljAlavMJH9iAh7sPOu0qYPire7rd7ZagNjjLwRTByGqVxiFqtQFtWr3u9y/l/AcaHsFrGoa4p+HFAdIpRC9gXrGmna7gJwqe+cjgy+wo4fjdJDz6SBJ2tD68gnvX6k0ttxLW/RtsqIGfTRQlfPSAxsobC6dnVDgORUrgD5+/nznSf1f91gZEw1c3AHobMBcguT5uQEfscMKhQKAGUkf05Iz74ODWB7s9eLdFiMdR+/1fh39vHe5/A2eXEiqYCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e62879bfb8f342deba835d379de53f99"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="">f8f2e9920b10030085c083eb37673abd</action_type_parent>
+        <attributes/>
+        <comment>Ask for Approval from Manager</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>eda0220c4b1543eab84934e454107fda</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>eda0220c-4b15-43ea-b849-34e454107fda</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YW0/jOhCA/0qU59J1miakvCEqJI72IlF2XxCKXHvSeuUmXduB7an63884dtrSQtnDgrSIfQF5xp5bvrEHrpdhSWcQnoR0PlfVLZU5q0oujKhKHXZCFNRWe9poQV/Cd2BGn5aLr9fL5QjUrWAQnFFDZTXJo66CHzVokwsDs3bR/gaeF5XqzmhJJ6BWqxu0z4WeS7r49spu5lRhlgZUeLIM2VRIrqAMT65vOqHg6LefFD0YDHpkHBESE5IljGQxjOPj9DimAGhC0jFI3HpZS7CVOVg2s5jfUyp/yMo/ekOnXhm0FivFbYD9Tgg/DZQcMLKCSg2dEJPh1FRqEZ4YVaNAAeVfSrlY75iK0qDR0O79qcW/6D4jhNidBWCyDJx2vcx96Z24GGJtR2ibmVr5rWxaYdW1KxOHgtbSnG3L3IYvc5u1O2LoWLanK1nPys+uSuHaQPulUVJrDALmNlMbu0+kGE2ru8s2ynNRNkXxSlkxKtcraowS49rYeJYhSJihoXyGVRflJLfVFc1hjGXWnUhcdAtZ3aFTLSZllzIbeBcLS7vnKB824m9UCZvFJzSDh1edUC/0maRab3LBIuY/ahuJy8znkLsy2CNMibk5RQe34MNdddat5qq0aS7NcmS3gXm/Je4rnwJ5zA6BzNgWyFc+ip2gPLrNMm9097FtjgWfncIjGx1G1ks2zDqGH0T2L7B/ILAKGH7pLWKfupNXq32Qf4He4+wgvWT7Gm5D2g3R88srVjfVFXwH4KHXBBfDDcHkpS7duPeGCHZpvXmAXQmepHjzGgPVeHCD8yc3KwTtjsCyLBTwACeJYFQV5o4qCC5KjbBLapMILh3u+5z/nrGnWgT6aZzgj+MiJlEvIhmkWcYGhLIsTZN+vNUimwGjzffRQvim0fh1y8lOv4xaoW+V3v+87B/vlSh9T9d9La52quwke3V+nbay7r6WAjm7sBylvXE6IBk/4gUZH/WzODmiDMgRpFECCU9ZEsWv8pas4SsESP6sZ4JEh54Jnj3UA+fe22NR+A5olg+NPc35nbHn5TrhjY3q7+vd+F7VqvwtYNlBYGH70v7HOdvldTeG5+Aa/8X1PeDKa0yeGngeqQf/EVIMtkgd1hAMnZ99z+1AwabAa+nEuRF7nI78hsbShyuxzWvyYrz23xKtf+aflXZ8yNtX08KIPfWC88HNf9zNNC6JFAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=eda0220c4b1543eab84934e454107fda"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="">f9d01dd2c31332002841b63b12d3aea1</action_type_parent>
+        <attributes/>
+        <comment>Update RITM to Closed Complete</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <generation_source/>
+        <order>18</order>
+        <parent_ui_id>3ab546bf-2277-4e54-a095-21f7fddd6b01</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>f9c9487690714bdfb87f4d5a07624d3c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>f9c94876-9071-4bdf-b87f-4d5a07624d3c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2U32/aMBDH/xXk5yhKCEUtbxMMadLWamXipWsjx76AJSdObYeWIf73nRMTIoraPvRhlZa3++nvXT66ux0paQFkQizNJKSNEZANlbVzGpZqeEyFhQK9XJhK0u3ybLCiGmstaDLZEbYWkmsoyeTuPiCCY3Z2waP4Kh6zJE6SYRQNL0dxNk6yeMgTCuwKW0iagcTUX04K2ueU2W111ve9Xzu4bgNKc6fnIgoIPFsoOaCSnEoDASloyalVeksmVtfo0ED5TSm3XcZalBY7Epf7bMQffPcycnk54GgM2lhnpn49rTufUUsX2JnZWvtUtlaCgWmXwiGntbTTvq9NuKmsUGVb0szpq5Wsi/K63QnpGhz+BnpqgyKgcnM65X6MfLFWT7cHlXNRNjvxQakYlZ1FrdUiq63TsyMgocBGaUGrSpSrtNJqI5pi1FKEK4lGmEv1hI8asSpDypzwENdKwzn6Z417SbVwU/zANli8D4jZmqmkxhxnwSWmj7VT0k7mZ0jbNbgSpkVlv+ADG/By90HHrgaGv7rH7W63AL3BXQ6mKEaqVRqHyGoNxja87vcvcX4HwyN4jWGIewzfHiSdSvQAc8XqZruCnxA885HBt9kR4fjDEB59JoTbsT49wb1r9SbLDcKmf4MttfC7jqKEJw9orLwxVUUlEVb+8PXnmeP8vqq3iI+GrxIPPeLnAiQ3R+K7QQ4nG/BlFJW2g52cbR8cLH2w4/7DwI/HUfP9x//fw//+LzBlzK+ICAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f9c9487690714bdfb87f4d5a07624d3c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="">f9d01dd2c31332002841b63b12d3aea1</action_type_parent>
+        <attributes/>
+        <comment>Update RITM to Closed Incomplete</comment>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>9c7fa690-0798-4d2e-9d62-a73f0956505c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>fd49b6dadca2442c96678ffb04faef80</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>fd49b6da-dca2-442c-9667-8ffb04faef80</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0HPxthxGtq8jWSBwdayZPSla40sXScC+aOSnDYL+e+7shTHpKHdoA8rzG/3U+dcn3vvdqSkBZAJMTSTkLZGQDZUNtapWargMRUGCvRyoWtJt7dngzVVWGtAkcmOsLWQXEFJJnf3AREcs7MLHsVX8ZglcZIMo2h4OYqzcZLFQ55QYFfYQtIMJKb+sFDQPofMbOuzvq/92sG1C1SKWzwXUUDg2UDJAZHkVGoISEFLTk2ltmRiVIMOBZTflHLbZaxFabAjsbnPWvzCdy8jm5cDUmPgYp2Z+vE4dz6jhi6xMzON8qlsXQkG2g2FQ04baaZ9n0u4qY2oSlfS8vTVlWyK8trNhHQNDn8DPY1GEFBbnha5p5Ev19XT4oByLsp2Jj4oK0ZlZ1FjlMgaY/HsCEgosFFa0LoW5SqtVbURbTFiKcKVRCPMZfWEj2qxKkPKLPAQx0rDOfpnrfuWKmFZfMM2WLwPiN7qqaRaH7ngENPHxiJxzDyH1I3BljAlavMJH9iAh7sPOu0qYPire7rd7ZagNjjLwRTByGqVxiFqtQFtWr3u9y/l/AcaHsFrGoa4p+HFAdIpRC9gXrGmna7gJwqe+cjgy+wo4fjdJDz6SBJ2tD68gnvX6k0ttxLW/RtsqIGfTRQlfPSAxsobC6dnVDgORUrgD5+/nznSf1f91gZEw1c3AHobMBcguT5uQEfscMKhQKAGUkf05Iz74ODWB7s9eLdFiMdR+/1fh39vHe5/A2eXEiqYCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fd49b6dadca2442c96678ffb04faef80"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=020a8ff776724c1bb86dbc630655a2ae^sys_idNOT IN05b50a7b89b548b78c719b8d47b28dc2,1c7b9eea270149e685f7f25c078d2526,3ab546bf22774e54a09521f7fddd6b01,3e3fbfa7126142ac93d6a5707f170a07,634ff2e33ef744aebe54dc6575bdd805,71a7d2ed22b344808860ec585ccd90ff,853f64d388f14facb337710d0f445095,9c7fa69007984d2e9d62a73f0956505c,ee53982e4b7d4bed9618075f06a2778d"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e23908eb83701350340256d6feaad316</block>
+        <comment>If License Type is Licensed</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>3ab546bf-2277-4e54-a095-21f7fddd6b01</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>05b50a7b89b548b78c719b8d47b28dc2</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>05b50a7b-89b5-48b7-8c71-9b8d47b28dc2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYBnQ5BkK37cAgcBAqQNUAe5tIGwIimbKEUqJOVEFfzvXUq0HSQukj6OvYnD3eXMcFfsiG5c3Th7py+sFWtFFl8fRkQoj+F3RwQjC0JGREHF8YtqxYQTWiG0Bdl4rOtW3GwF5WdLcCD1Ok8iwx8bbl0uHK+iLRgBheQ2khilLM9dW/Pd7lsTx2N2M2AMKzJhawnt/T8vTDdCMsODvBoMqnHckEX3aquXO4eszJI4o+P0fJzGcTqbJMX5uEhSNgY+OceCEgouMXT5wo8TFnk6CFlnhFqH9U1IXe1BbZinksYjwp8dVwwpL0qQlo9IBYqB06YlC2caBAwHdqtke4jYCOWGK6rg2Yof3FeKYx9ZctRF+bB7WObB5QEuL9FapNJQ15gQSjcarbODI4yX0Ei3fIkNAbd1r7JPcf4aQraWTaU+D2aQQ4H9pSLS4EUxXnulnnsQUq42+unLnuWVUL0rYVNqCvKwAofeFY3zfDrCJa+wUF5BXaOjeW30VvTJyKWK1hIXUSn1Ex7qezwC6olHaCxEV4hf9vB9aKZPWAaTsRdsbqkR9V5bfzjZjYht7VKCtUeNaG7+2HiGg+KgLR/s8Sl9oQs8eMuDjN2oI57VjV4Leq2sA5S9au21b8E4K7IYpsVsXmSTWTGd0WkyL2ZsMi3SGaMpCa1axlAmc5qcblUYn2jLvAeO4/t27sj7I/KBc9+MyNnQ+b9m9DvTkrwzLQH50Lhk2f9p+etp8TQLsILm/euB5fwP6w/HJZh+JbhkJ1vo1Dw9+J4OD8L+NqiwmHbnsev9o+Y3Wmw5P3VH6Emb7172Edv9BObUtvoeBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f63908eb83701350340256d6feaad31b</block>
+        <comment>End Flow on SAM Rejection</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id>9c7fa690-0798-4d2e-9d62-a73f0956505c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>1c7b9eea270149e685f7f25c078d2526</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>1c7b9eea-2701-49e6-85f7-f25c078d2526</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a23908eb83701350340256d6feaad314</block>
+        <comment>If Manager Approval is Approved</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>3ab546bf22774e54a09521f7fddd6b01</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>3ab546bf-2277-4e54-a095-21f7fddd6b01</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K5Of28r5KrRvqAgJiQ1pIF42FN3YTmvNsTPbAbKo/33XSdoi6AT7eNxbfex7fc7xPU1HTOPrxrtbc+acXGuy/HI/IVIHDH93RHKyJGRCNFQCfzGjufTSaIQeQDUB6zrBgcYxZdO0iLJpmgiYFqfpYpqkIs3SiJ6UHGZQ19ZgTe48eLHdfm0oTfiACo79uHS1gvbuH7dlG6m4FaO0Giwq8cKSZfdiq5e6gKzMIpqxJJ4nMaXxaRoV86SIYp6ASOfYUEEhFB5dPfPiiD2+rQPkvJV6Pa6vxtKbHWgsD1RiOiHiyQvNkfKyBOXEhFSgOXhjW7L0tkHACuDXWrX7Exup/fA8FTw5+UOETpSGk6VAXUwMu/tlPno8wOU5eEAqDfONHY+yjZFMuMERLkpolF89x4YD13Wvsi/xUKhdtVFNpT8NZpB9g92TItI4JCHqoDRwH4WUNxvz+HnH8kLq3pVxUxkGar8Cj94VjQ98OiKUqLBRXuGDo6N5eHXZFyOXarZWuJiVyjzipWG+Z8AC8RkaC7MLxM97+A6sDCo+YhssxllwuWNW1jtt/eVkOyGudSsFzh00orn59yYwHBSP2vLBnlDSNzrDix/EKGM76UhgdWXWkl1qHF2UfdO6yzCCCRRZOi/KOD45SUWWAl1kcVTitHM+L2hExlEtKZTRgkXHRxWSI2OZ98Ahuq9TR96OyDvufRWRD8Pk/5rR76QleiMtI/KuuGTZ/7T8dVoCzQKcZHn/5cB24Q/rD+Mymn4hheJHR+hYnu7DTA+s9q/BpMOy24Bd7j5oYaPFkQupO0CPxn4Lsg/Y9if9owrNGgcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ae3908eb83701350340256d6feaad30c</block>
+        <comment>If Manager Approval is Rejected</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>3e3fbfa7126142ac93d6a5707f170a07</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>3e3fbfa7-1261-42ac-93d6-a5707f170a07</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJn26BeduxbkCBAgLQBmiCXNhBWJGWzpUiVpJKogv+9S0m2g8ZF0sexN3HIXc6sZqSOmMbXjXe35tQ5udZk9el+QqQOGD53RHKyImRCNFQCn5jRXHppNEIPoJqAdZ3gQOOYsmlaRNk0TQRMi5N0OU1SkWZpRBclhxnUtTVYkzsPXmy3nxtKE27FF8G84NiPS1craO/+cVu2kQrXo7QaLCrxwpJV99NWL3UJWZlFNGNJPE9iSuOTNCrmSRHFPAGRzrGhgkIoPHr2bBZHxuPbOkDOW6nX4/pqLL3ZgcbyQCWmEyKevNAcKa9KUE5MSAWagze2JStvGwSsAH6tVbs/sZHaD6+ngicnv4vQidJwshSoi4lhd7/MxxkPcHkOHpBKw3xjx6NsYyQTbpgIFyU0yp89x4YD13Wvsi/xUKhdtVFNpT8MwyD7BrtXikjjkISog9LAfRRS3mzM48cdywup+6mMm8owUPsVeJxd0fjApyNCiQob5RXaACeaBy/Ivhi5VLO1wsWsVOYRLw3+ngELxGc4WJhdIH7ew3dgZVDxHttgMXrB5Y5ZWe+09ZeT7YS41p0pcO6gEYebf2sCw0HxqC0fxhNK+kanePGDGGVsJx0JrK7MWrJLjdZF2TetuwwWTERSFiUsongepTGwZcLnkC3Q7tGCAl2Q0aolhTJasui4VSE5Ysu8Bw7RfZk68npE3nDvi4i8G5z/a0a/k5bolbSMyJvikmX/0/LXaQk0C3CS5f2fA9uFD9YfxmUc+oUUih+10LE83QdPD6z2b4NJh2W3Abvc/dDCRouWC6k7QI/Gfg2yD9j2B9vCGpkaBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">363908eb83701350340256d6feaad320</block>
+        <comment>If IT Security Rejected</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>14</order>
+        <outputs_assigned/>
+        <parent_ui_id>71a7d2ed-22b3-4480-8860-ec585ccd90ff</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>634ff2e33ef744aebe54dc6575bdd805</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>634ff2e3-3ef7-44ae-be54-dc6575bdd805</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJn29CDshPfAgcBAqQN0AS5tIGw4sNmS4kqSSVRBf97l5JsB42LpI9jb+KQu5xZzUgdMY2vG+9uzZlzal2R5af7CVFVwPC5I4qTJSETUkEp8ImZiiuvTIXQA+gmYF3HaMooS+IpP6F0SouETgu6YNO4WMi0YKcZMDqDurYGa3LnwYvt9nMTRSm34otgXnDsx5WrNbR3/7gt2yiN61FaDRaVeGHJsvtpq5d6CpnM4ihjaTJPkyhKTmhczNMiTngKgs6xoYZCaDy6ejaLI+PxbR0g562q1uP6aiy92YHG8kAliSZEPHlRcaS8lKCdmJASKg7e2JYsvW0QsAL4daXb/YmNqvzwekp4cuq7CJ2iKJyUAnUxMezul/k44wGW5+ABqTTMN3Y8yjZGMeGGiXAhodF+9RwbDlzXvcq+xEOhd9VGN2X1YRgG2TfYvVJEGockRB2UBu6jEHmzMY8fdywvVNVPZdzUhoHer8Dj7IrGBz4dEVqU2Cgv0QY40Tx4QfXFyKWcrTUuZlKbR7w0+HsGLBCf4WBhdoH4eQ/fgVVBxXtsg8XoBZc7ZlW909ZfTrYT4lq30uDcQSMON//WBIaD4lFbPownlPSNzvDiBzHK2E46ElhdmbVilxVaF2XftO4yWHCeUikTkaZCLigFUYiMcjbPFlnB+UmUkdGqMgIZn7L4uFUhPWLLvAcO0X2ZOvJ6RN5w74uIvBuc/2tGv5OW+JW0jMib4pJl/9Py12kJNAtwiuX9nwPbhQ/WH8ZlHPqFEpoftdCxPN0HTw+s9m+DKYdltwG73P3QwkaLlgupO0CPxn4Nsg/Y9gcIrkJzGgcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3a3908eb83701350340256d6feaad31d</block>
+        <comment>If Urgency is Critical</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <parent_ui_id>3ab546bf-2277-4e54-a095-21f7fddd6b01</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>71a7d2ed22b344808860ec585ccd90ff</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>71a7d2ed-22b3-4480-8860-ec585ccd90ff</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K8jPVZSPppS+oSIkJDakFfGyocixb1prjh1sp5BV/e+7ThyKoBPs43Fv9bHv9TnH9zQ7olvXtM7e6nNrxVqRxdf7CRHKY/h7RwQnC0ImRNEa8BfTigsntEJoS2Xrsd1uBWYrGJwsqaNSr4skMvDQgnWFcFBHW2oELSXYqDVrUKzb77+1cZzxpcFejEpsxoVtJO3u/mVPthGSGwiiGmpQgwNDFrtXW73IM5pXeRLnLEtnWRrH6XyalLOsTFKeUZjOsKGkJUg8unzhwhFjXNd4yDoj1Dqsr0PpagS14Z5KGk8IPDlQHJBERaWFCamp4tRp05GFMy0CBii/UbJ7PrERyg0PU9MnK36A7xTH/mQFqIvBsPu8LILBA1xdoKtIpWWuNeEo22j02w6OcKhoK93yJTYcuGl6lX2J8y8QqrVsa/V5MIM8NxjfE5HWIglovFLPPQipVhv9+GVkeSlU70rYlNo/5LiiDr0rW+f57AhIqLFRUdOmQUeLxuit6IuRSx2tJS6iSupHvNRPdkSZJx6hsTS6RPyih+/CHH3CNliMs2ALy4xoRm395WQ/IbazS0mtPWhEc4uH1jMcFAdtxWCPL+kbnePFWwgy9pMd8ayu9VqwK2UdRdmrzl75ETxN6ClPgadpmU2n83g+n8XA8nnOGD+Lq4qEUa1iWiVnLDk+qjQ7MpZFDxxC+zZy5P2IfODeNxE5GSb/14x+Jy3JO2kJyIfikuf/0/LXafE0S2oFK/pvBrbzf1h/GJdg+qUAyY+O0LE83fuZDt+C8TWYsFh267Gr8VPmNzocOZ+6A/SozXcv+4DtfwJBDAvAFAcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3e3908eb83701350340256d6feaad322</block>
+        <comment>End Flow on Security Rejection</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <parent_ui_id>634ff2e3-3ef7-44ae-be54-dc6575bdd805</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>853f64d388f14facb337710d0f445095</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>853f64d3-88f1-4fac-b337-710d0f445095</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ee3908eb83701350340256d6feaad318</block>
+        <comment>If Software Asset Team Rejected</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id>05b50a7b-89b5-48b7-8c71-9b8d47b28dc2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>9c7fa69007984d2e9d62a73f0956505c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>9c7fa690-0798-4d2e-9d62-a73f0956505c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJn29DDki3fAgcBAqQN0AS5tIGw4sNmS4kqSSVRBf97l5JsB42LpI9jb+KQu5xZzUgd0Y2rG2dv9Zm1clOR1af7CZGVx/C5I5KRFSETUkHJ8YnqikkndYXQA6jGY10XpglbpsV8CiFk03kC6bQQczGN4iiLBCwWy2U2g7o2Gmty68Dx3e5zEwQxM/wLp44z7MekrRW0d/+4Ld1KhetRWg0GlThuyKr7aauXmkEikjBIaBylcRQE0XIeFmlchBGLgc9TbKig4AqPrp/N4sR4XFt7yDojq824vhpLb/agNsxTiYIJ4U+OVwwprwQoyyekhIqB06YlK2caBAwHdl2p9nBiKys3vJ4Snqz8zn2nIPAnBUddlA+7h2U+zniAxTk4QCoNdY0Zj9KtlpTbYSKMC2iUWz/HhgPXda+yL3FQqH21Vk1ZfRiGQQ4N9q8UkcYiCV57pZ77KETcbPXjxz3LC1n1Uxk3laagDitwOLuicZ5PR7jiJTbKS7QBTjT3XpB9MXIpZxuFi5lQ+hEv9f6eAfXEZzhYmF0gft7Dd2CkV/Ee22AxesHmlhpZ77X1l5PdhNjWrhVYe9SIw82/NZ7hoHjUlg/j8SV9ozO8+IGPMnaTjnhWV3oj6WWF1kXZN6297C1IFwLSLAgW2XLOIp6xNIJFLIIsSRN0JhmtKgIQYUbD01aF+IQt8x44Rvdl6sjrEXnDvS8i8m5w/q8Z/U5awlfSMiJvikuS/E/LX6fF0yzASpr3fw5s5z9YfxiXcegXkit20kKn8nTvPT2wOrwNKi2W3Xrscv9D8xstWs6n7gg9avPVyz5iux/+833lGgcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">623908eb83701350340256d6feaad312</block>
+        <comment>End Flow on Manager Rejection</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id>3e3fbfa7-1261-42ac-93d6-a5707f170a07</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>ee53982e4b7d4bed9618075f06a2778d</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:36</sys_updated_on>
+        <ui_id>ee53982e-4b7d-4bed-9618-075f06a2778d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_020a8ff776724c1bb86dbc630655a2ae</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:35</sys_created_on>
+        <sys_id>2239c4eb83701350340256d6feaad3c0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Software Installation Request Automation" source="x_2219730_softwa_0">529204ef83301350340256d6feaad3e9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:35</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_020a8ff776724c1bb86dbc630655a2ae</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:35</sys_created_on>
+        <sys_id>ee39c4eb83701350340256d6feaad3a0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Software Installation Request Automation" source="x_2219730_softwa_0">529204ef83301350340256d6feaad3e9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:35</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_020a8ff776724c1bb86dbc630655a2ae"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version>-1</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Fulfillment workflow for Software Installation Request catalog item with manager, asset team, and security approvals.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>software_installation_request_workflow</internal_name>
+        <label_cache>[{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"37ee9f87-d114-4838-b975-b198293ae464":["requested_item"],"eda0220c-4b15-43ea-b849-34e454107fda":["record"],"e62879bf-b8f3-42de-ba83-5d379de53f99":["record"],"165d86b4-a1a9-45a6-bf4f-23292fa77889":["record"],"fd49b6da-dca2-442c-9667-8ffb04faef80":["record"],"c43c4c21-d844-4b24-b47c-1b7f3bc95ac4":["record"],"5b177164-c115-4a59-8a73-568796b665fc":["record"],"36bfab31-05ae-4f8d-b2e9-324223687b9a":["ah_requested_item"],"f9c94876-9071-4bdf-b87f-4d5a07624d3c":["record"]},"attributes":{}},{"name":"Service Catalog_1.request_item.request.requested_for.manager","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"eda0220c-4b15-43ea-b849-34e454107fda":["approval_conditions"]},"attributes":{}},{"name":"eda0220c-4b15-43ea-b849-34e454107fda.approval_state","label":"eda0220c-4b15-43ea-b849-34e454107fda➛approval_state","type":"choice","base_type":"choice","usedInstances":{"3e3fbfa7-1261-42ac-93d6-a5707f170a07":["condition"],"3ab546bf-2277-4e54-a095-21f7fddd6b01":["condition"]},"attributes":{}},{"name":"Service Catalog_1.request_item.variables.license_type","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"05b50a7b-89b5-48b7-8c71-9b8d47b28dc2":["condition"]},"attributes":{}},{"name":"static.","label":"static➛","usedInstances":{"165d86b4-a1a9-45a6-bf4f-23292fa77889":["approval_conditions"],"c43c4c21-d844-4b24-b47c-1b7f3bc95ac4":["approval_conditions"]},"attributes":{}},{"name":"165d86b4-a1a9-45a6-bf4f-23292fa77889.approval_state","label":"165d86b4-a1a9-45a6-bf4f-23292fa77889➛approval_state","type":"choice","base_type":"choice","usedInstances":{"9c7fa690-0798-4d2e-9d62-a73f0956505c":["condition"]},"attributes":{}},{"name":"Service Catalog_1.request_item.variables.urgency","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"71a7d2ed-22b3-4480-8860-ec585ccd90ff":["condition"]},"attributes":{}},{"name":"c43c4c21-d844-4b24-b47c-1b7f3bc95ac4.approval_state","label":"c43c4c21-d844-4b24-b47c-1b7f3bc95ac4➛approval_state","type":"choice","base_type":"choice","usedInstances":{"634ff2e3-3ef7-44ae-be54-dc6575bdd805":["condition"]},"attributes":{}},{"name":"Service Catalog_1.request_item.variables.software_name","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"36bfab31-05ae-4f8d-b2e9-324223687b9a":["ah_short_description"]},"attributes":{}},{"name":"Service Catalog_1.request_item.variables.version_required","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"36bfab31-05ae-4f8d-b2e9-324223687b9a":["ah_short_description"]},"attributes":{}},{"name":"Service Catalog_1.request_item.request.requested_for.name","label":"Trigger - Service Catalog➛Request Item","type":"reference","base_type":"reference","usedInstances":{"36bfab31-05ae-4f8d-b2e9-324223687b9a":["ah_short_description"]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Software Installation Request Workflow</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Software Installation Request Workflow">020a8ff776724c1bb86dbc630655a2ae</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7a3908eb83701350340256d6feaad39a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=7a3908eb83701350340256d6feaad39a"/>
+    <sys_variable_value action="delete_multiple" query="document_key=7a3908eb83701350340256d6feaad39a"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=7a3908eb83701350340256d6feaad39a"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=7a3908eb83701350340256d6feaad39a^sys_idNOT INb23908eb83701350340256d6feaad39c"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>7a3908eb83701350340256d6feaad39a</id>
+        <name>Software Installation Request Workflow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>b23908eb83701350340256d6feaad39c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=b23908eb83701350340256d6feaad39c"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=7a3908eb83701350340256d6feaad39a^sys_idNOT IN363908eb83701350340256d6feaad39e,c33908eb83701350340256d6feaad3b5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</model>
+        <model_id>7a3908eb83701350340256d6feaad39a</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_7a3908eb83701350340256d6feaad39a</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>363908eb83701350340256d6feaad39e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=363908eb83701350340256d6feaad39e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</model>
+        <model_id>7a3908eb83701350340256d6feaad39a</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_7a3908eb83701350340256d6feaad39a</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>c33908eb83701350340256d6feaad3b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c33908eb83701350340256d6feaad3b5"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=7a3908eb83701350340256d6feaad39a"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7a3908eb83701350340256d6feaad39a"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=7a3908eb83701350340256d6feaad39a^sys_idNOT IN0b3908eb83701350340256d6feaad3f8"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:38</sys_created_on>
+        <sys_id>0b3908eb83701350340256d6feaad3f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:38</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/7VTTW/CMAz9K1VOm9QDu3LbBakS0yRgu6AJmcQt0VKnywfQIf77nJUVxmCXabf4I37P9vN8J4LTVYWuIB+AJE5bXygxFCIXBpZo+DmJlJXGbrKC2KspoCMws7ZBDsqV1RLZr7BBUkih+9z5x9qzPd+JcopvEbm+GA5yUT6Diek3UMu55fgcSVPGoUxaBtuGlFLUUGFXmmsZlAGZZgnGI3ue/Kn1oL3XVB0c+/wq/BLka+VsJHWNxTEju1FYQjTh9t/olNbh73S+Z/yBxEsuaiAFwbr2mORsPcO6MRCwd1qn0Inh3YCZEtQJz0VaJEYLnQSxvjRMpT2XaS8OWq60UQ6JhcE0GnBcNSSM3RXJXYQNZ/o78GSWrJikxGPzPzt1COqRTHuSsvX6vdtH9Lg4UfPXcKYru5lgiS4tbqTpE+4QNFaC6S0IfFTLGNCnnkCt02GlowqOp7Hf9+MZaTSHY/PS6Sbcy6DX2C/pA/WoHfafAwAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=7a3908eb83701350340256d6feaad39a^sys_idNOT IN073908eb83701350340256d6feaad3f7,433908eb83701350340256d6feaad3f2,473908eb83701350340256d6feaad3f3,4b3908eb83701350340256d6feaad3ee,4b3908eb83701350340256d6feaad3f4,8b3908eb83701350340256d6feaad3f6,cb3908eb83701350340256d6feaad3f0,cb3908eb83701350340256d6feaad3f2,cf3908eb83701350340256d6feaad3f3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Update RITM to Closed Complete</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <generation_source/>
+        <order>18</order>
+        <parent_ui_id>3ab546bf-2277-4e54-a095-21f7fddd6b01</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:38</sys_created_on>
+        <sys_id>073908eb83701350340256d6feaad3f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:38</sys_updated_on>
+        <ui_id>f9c94876-9071-4bdf-b87f-4d5a07624d3c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2U32/aMBDH/xXk5yhKCEUtbxMMadLWamXipWsjx76AJSdObYeWIf73nRMTIoraPvRhlZa3++nvXT66ux0paQFkQizNJKSNEZANlbVzGpZqeEyFhQK9XJhK0u3ybLCiGmstaDLZEbYWkmsoyeTuPiCCY3Z2waP4Kh6zJE6SYRQNL0dxNk6yeMgTCuwKW0iagcTUX04K2ueU2W111ve9Xzu4bgNKc6fnIgoIPFsoOaCSnEoDASloyalVeksmVtfo0ED5TSm3XcZalBY7Epf7bMQffPcycnk54GgM2lhnpn49rTufUUsX2JnZWvtUtlaCgWmXwiGntbTTvq9NuKmsUGVb0szpq5Wsi/K63QnpGhz+BnpqgyKgcnM65X6MfLFWT7cHlXNRNjvxQakYlZ1FrdUiq63TsyMgocBGaUGrSpSrtNJqI5pi1FKEK4lGmEv1hI8asSpDypzwENdKwzn6Z417SbVwU/zANli8D4jZmqmkxhxnwSWmj7VT0k7mZ0jbNbgSpkVlv+ADG/By90HHrgaGv7rH7W63AL3BXQ6mKEaqVRqHyGoNxja87vcvcX4HwyN4jWGIewzfHiSdSvQAc8XqZruCnxA885HBt9kR4fjDEB59JoTbsT49wb1r9SbLDcKmf4MttfC7jqKEJw9orLwxVUUlEVb+8PXnmeP8vqq3iI+GrxIPPeLnAiQ3R+K7QQ4nG/BlFJW2g52cbR8cLH2w4/7DwI/HUfP9x//fw//+LzBlzK+ICAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=073908eb83701350340256d6feaad3f7"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Update RITM to Closed Incomplete</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>3e3fbfa7-1261-42ac-93d6-a5707f170a07</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>433908eb83701350340256d6feaad3f2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>e62879bf-b8f3-42de-ba83-5d379de53f99</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0HPxthxGtq8jWSBwdayZPSla40sXScC+aOSnDYL+e+7shTHpKHdoA8rzG/3U+dcn3vvdqSkBZAJMTSTkLZGQDZUNtapWargMRUGCvRyoWtJt7dngzVVWGtAkcmOsLWQXEFJJnf3AREcs7MLHsVX8ZglcZIMo2h4OYqzcZLFQ55QYFfYQtIMJKb+sFDQPofMbOuzvq/92sG1C1SKWzwXUUDg2UDJAZHkVGoISEFLTk2ltmRiVIMOBZTflHLbZaxFabAjsbnPWvzCdy8jm5cDUmPgYp2Z+vE4dz6jhi6xMzON8qlsXQkG2g2FQ04baaZ9n0u4qY2oSlfS8vTVlWyK8trNhHQNDn8DPY1GEFBbnha5p5Ev19XT4oByLsp2Jj4oK0ZlZ1FjlMgaY/HsCEgosFFa0LoW5SqtVbURbTFiKcKVRCPMZfWEj2qxKkPKLPAQx0rDOfpnrfuWKmFZfMM2WLwPiN7qqaRaH7ngENPHxiJxzDyH1I3BljAlavMJH9iAh7sPOu0qYPire7rd7ZagNjjLwRTByGqVxiFqtQFtWr3u9y/l/AcaHsFrGoa4p+HFAdIpRC9gXrGmna7gJwqe+cjgy+wo4fjdJDz6SBJ2tD68gnvX6k0ttxLW/RtsqIGfTRQlfPSAxsobC6dnVDgORUrgD5+/nznSf1f91gZEw1c3AHobMBcguT5uQEfscMKhQKAGUkf05Iz74ODWB7s9eLdFiMdR+/1fh39vHe5/A2eXEiqYCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=433908eb83701350340256d6feaad3f2"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Update RITM to Closed Incomplete</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>9c7fa690-0798-4d2e-9d62-a73f0956505c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:38</sys_created_on>
+        <sys_id>473908eb83701350340256d6feaad3f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:38</sys_updated_on>
+        <ui_id>fd49b6da-dca2-442c-9667-8ffb04faef80</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0HPxthxGtq8jWSBwdayZPSla40sXScC+aOSnDYL+e+7shTHpKHdoA8rzG/3U+dcn3vvdqSkBZAJMTSTkLZGQDZUNtapWargMRUGCvRyoWtJt7dngzVVWGtAkcmOsLWQXEFJJnf3AREcs7MLHsVX8ZglcZIMo2h4OYqzcZLFQ55QYFfYQtIMJKb+sFDQPofMbOuzvq/92sG1C1SKWzwXUUDg2UDJAZHkVGoISEFLTk2ltmRiVIMOBZTflHLbZaxFabAjsbnPWvzCdy8jm5cDUmPgYp2Z+vE4dz6jhi6xMzON8qlsXQkG2g2FQ04baaZ9n0u4qY2oSlfS8vTVlWyK8trNhHQNDn8DPY1GEFBbnha5p5Ev19XT4oByLsp2Jj4oK0ZlZ1FjlMgaY/HsCEgosFFa0LoW5SqtVbURbTFiKcKVRCPMZfWEj2qxKkPKLPAQx0rDOfpnrfuWKmFZfMM2WLwPiN7qqaRaH7ngENPHxiJxzDyH1I3BljAlavMJH9iAh7sPOu0qYPire7rd7ZagNjjLwRTByGqVxiFqtQFtWr3u9y/l/AcaHsFrGoa4p+HFAdIpRC9gXrGmna7gJwqe+cjgy+wo4fjdJDz6SBJ2tD68gnvX6k0ttxLW/RtsqIGfTRQlfPSAxsobC6dnVDgORUrgD5+/nznSf1f91gZEw1c3AHobMBcguT5uQEfscMKhQKAGUkf05Iz74ODWB7s9eLdFiMdR+/1fh39vHe5/A2eXEiqYCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=473908eb83701350340256d6feaad3f3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent display_value="Get Catalog Variables">22f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment>Get Catalog Variables from RITM</comment>
+        <compiled_snapshot>330ba3abc31013002841b63b12d3aee8</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>4b3908eb83701350340256d6feaad3ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>37ee9f87-d114-4838-b975-b198293ae464</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VW2tbORD+K+Y8G3PuF7/tpgQKuy3ES19KEbqMYlGdSyUdu6nJf9/RudhOXJIUNgstfdRoLt/MN5/08RA0tIZgHXDqqG5vyY4aRZkGGyyDHdW9v0vyipY8S7K8YqlgvKQFo2UGRZVCxAVdKwc1aTun2oY0sF8ClbEMizKvIE1zjlFVxDPJeZymVczyi4CcY9ZK5FTmVSqzrASa5xAKmXCsIi8rFCEXMsqqHDAnLQoWFyXnsqiqJC7iGC4CojwOc5knScKKtChpJUoIYyyal2UkRHkRwMO8qmLOyiQPUyErGktAhDzlRV5lGX8cgPMSynaa3n34PbYfGltHDe6gAxOsDwHfKi0MNMH646dloATOsWAhowllPInCKAnDuEwjlicsikVCQRaYQlMGGl2vxi1efDjb4icW3N11/srq3m5Zzz+Dm4x/Tfk2/mbx53zVGuFRxssAvjpoBCA8SbWFZVDTRlDXmrujxQAV7xt9MmxV4zBn4J2/WvUNS0dxGIbeVQL2zGG8Ph7JtFGjWb7BFjbO9Nz1ZnLl21Zx7GWYlgBJe+2uzm2jw/th3mOI891P0a3u6+bdOKDgmGBeYLT0FkFA53v14KdO5Gbb7m9mlNeqGcYyXeqWU308UeeMYr3zeA6BskRqNEFz4gG3AIZJBkMIFgUNNZYjNe061dySzrQ7NZRAxPXqVuNhJXW7R2hW3TYryn17KySArq7R/mYwz0vwN6bBYE+AAGL6xqkayPC4EdXgLtqdwkVcBzhaX141XPfoWeMolMEqR6jg7MnNj+YMBBiyN2Olo0tnMMbsgFhsibuhyenKtr1BgmcyHqviHj3u7JWm1p7owb0gX3o/3JGsiRYyMutDuFGd+wOnsYOJgfvl8Yk38KUHiyiIr3b2vh8OG0SJa7KY9EOi1eQ8uN7fXz5uL9Atk0/pFuiZbjc9qxWuhVjcjHVPur1APYn2pJmHkr05s096DZ/Wq2fkZXJN4odatZwgvBnY92R7M6NfvB2dfkoRyw1Qw7fXCrQntulrNgjqobhfS7YtskKEabtuanqQ0GsoBClC3hyQ+bN4JJQMPzcBaVxCVaQJ8BK/RhmVJU0pjyENL2WyaaXbUwOLt43FlJgcOz5b8mc19PTfF51p6J8J/CziYePsAvf8+B0uNv4FWz7X7o8rLHo1hTmCLD8AaAkmPr7JxI4tfU98zw/il1Cjr/V/aRE/cAN166afi5xzNf9s2Aiy4iGejC/6ev87SX/6FzzCqUXZDAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4b3908eb83701350340256d6feaad3ee"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Update RITM to Closed Incomplete</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <generation_source/>
+        <order>15</order>
+        <parent_ui_id>634ff2e3-3ef7-44ae-be54-dc6575bdd805</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:38</sys_created_on>
+        <sys_id>4b3908eb83701350340256d6feaad3f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:38</sys_updated_on>
+        <ui_id>5b177164-c115-4a59-8a73-568796b665fc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0HPxthxGtq8jWSBwdayZPSla40sXScC+aOSnDYL+e+7shTHpKHdoA8rzG/3U+dcn3vvdqSkBZAJMTSTkLZGQDZUNtapWargMRUGCvRyoWtJt7dngzVVWGtAkcmOsLWQXEFJJnf3AREcs7MLHsVX8ZglcZIMo2h4OYqzcZLFQ55QYFfYQtIMJKb+sFDQPofMbOuzvq/92sG1C1SKWzwXUUDg2UDJAZHkVGoISEFLTk2ltmRiVIMOBZTflHLbZaxFabAjsbnPWvzCdy8jm5cDUmPgYp2Z+vE4dz6jhi6xMzON8qlsXQkG2g2FQ04baaZ9n0u4qY2oSlfS8vTVlWyK8trNhHQNDn8DPY1GEFBbnha5p5Ev19XT4oByLsp2Jj4oK0ZlZ1FjlMgaY/HsCEgosFFa0LoW5SqtVbURbTFiKcKVRCPMZfWEj2qxKkPKLPAQx0rDOfpnrfuWKmFZfMM2WLwPiN7qqaRaH7ngENPHxiJxzDyH1I3BljAlavMJH9iAh7sPOu0qYPire7rd7ZagNjjLwRTByGqVxiFqtQFtWr3u9y/l/AcaHsFrGoa4p+HFAdIpRC9gXrGmna7gJwqe+cjgy+wo4fjdJDz6SBJ2tD68gnvX6k0ttxLW/RtsqIGfTRQlfPSAxsobC6dnVDgORUrgD5+/nznSf1f91gZEw1c3AHobMBcguT5uQEfscMKhQKAGUkf05Iz74ODWB7s9eLdFiMdR+/1fh39vHe5/A2eXEiqYCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4b3908eb83701350340256d6feaad3f4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment>Create Catalog Task for Software Installation</comment>
+        <compiled_snapshot>af51fd0e73141300612c273ffff6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <generation_source/>
+        <order>17</order>
+        <parent_ui_id>3ab546bf-2277-4e54-a095-21f7fddd6b01</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:38</sys_created_on>
+        <sys_id>8b3908eb83701350340256d6feaad3f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:38</sys_updated_on>
+        <ui_id>36bfab31-05ae-4f8d-b2e9-324223687b9a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YbW/bNhD+K4I+tYDh6f0l37ZkAQp0LRYX2YeuFSjyGAuVJZWi4mZB/vuOImUrlms3W1K0RfPF0R2P98J7jo/09tauyArsE5ssszUppD2zr0nZKYmL/7OibUpyc2lEUuDPzG6IQCMJwj65temyKJmAyj55+25mFwyX8Th0OXMg9t3A9R0ncj3qxT7Hv4jEuYdblCSHEpf+pX1OgpA3jRLkdV0CqYzgpTF6g2H8ck7KVgVTC6YCCWY2fJJQMcAIuNLN7BWpGJG1uNlIBBD2uiq3gmVRSdzRVos/tcU/6DRw1DoOmBMFrds8ZqYgWszPiCQLLAqVnTBL6bIuKLS6Ggw46Up5OpbpBa8bWdSVNpEkLwfruuxW1StdDXuzwU79jfRs7+F0LUYJjaqESs3kyRfLen0xpHFeVH3RjLKsKSk3T0RKUeSdVAHf2lDCCjfKVqRpiuoqa0R9XfTGGOxqflXiw5yX9RqdtsVVNSdUZTbHwpP5OcrPevElEYVK8w/cBo3vZnZ7056WpG23yWKVs4+dikSnbnLIdJ2UCRVFI39FB9dgwr2bjTuYF1CydtTDuD867xO4EnXX/N05js9Cx3OS0CdxkpMg9Hme8IAE1Il8P3fzkL7HVHpXmIi2WNRcrokAq6haScqSKJUlSfvB4rWwNupF1zS1kJYEspq///3PKYS+gYiOwTc+CF9CR/A9Hwq+5wwMhCWsMH8JmT6THSQbpXVplAbN/qOhOQodZwfQLc1UnT6D61Ns3LK+st7oJV8d41MIK2D/AAguqqaT7RxbpC9G1rfMUVRTfRzYPdr9GN1+lJKEhn4YpXnAcprg5UKSEOI0AJcyclJg82V1fwxZBesZEO5xJ06iFIIgomiVujTklHpBkHp5NDGIKO6asojwKA14GCZAoggcxn2KXvjUQ+xQxt0wjQD3JDFednFCKY/T1Pdiz4OJgRt5TsQR534eB3FCUpaA46HTKElcxpKJAQ6FNPVonviREzCeEo8DRkgDGkdpGNJdg+kI+lm2Lyvb0TmZH6Q5MJqTw1C5HHXxgQY3o7Mtu3aZd/QDyJ25uVAa67dBZaZm9GhT0/UmU/MbokGPz3KKNuN4D2HttueAXQB9JW1uqObTTFKcgHUnsKhDAaadqEckqtZ8G9+z56gpKlp2DLIVlqcQ6HmjBtneJ4WjwEBka6G9myVPRMjaJXKPbEReRtP7hSYu1u3tAsQ1NoNlUJK5cwEfO2hlpkox36Q0bw2r6e+Ouzvr2QNsr0G0qqJKXQhgd3fPe6Z0dAvzMPwCy9BsriOYDtcfJKtjs88/zBGj0exbqB6wzu71wOEOGcYfIrS62p18g9DMPO/nzPvOeeEXDZIRZdxOkC2R3wHhVnGsjwk/1MdJMurjNyoE65UO4TORDe88u7KX+/YwHew8sIP168CeBk6+3e4dndTebxdb/XfR5OilVDZ92D1n29y0yCR0M5vaaO7wFKjYvFgPDFLN9RE6QmS8DAIvgTQOfKAJ8mXuJgkJCPUgcKaw2Xw0eDH+pnChb4j//93vHpiGF/+BGb/QwR/JzeBr2+X34XUxkht0hY92P/je5DMCRjdEduhTgsntu7wz+AKIoMv+Qw9uaWba1wEZcgPEWO//iXnqlgXtgOgYj9pHAb/k1dE/SJ+cEVIuhtB2ILIv6ofDwz0MD33X/Ed0YHiH0DFJ7IfAR7fK9QXxVRBS46lkTNRNY5J+ZJC8+xcKaqWRIRoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8b3908eb83701350340256d6feaad3f6"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment>Ask for Approval from Manager</comment>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>cb3908eb83701350340256d6feaad3f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>eda0220c-4b15-43ea-b849-34e454107fda</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YW0/jOhCA/0qU59J1miakvCEqJI72IlF2XxCKXHvSeuUmXduB7an63884dtrSQtnDgrSIfQF5xp5bvrEHrpdhSWcQnoR0PlfVLZU5q0oujKhKHXZCFNRWe9poQV/Cd2BGn5aLr9fL5QjUrWAQnFFDZTXJo66CHzVokwsDs3bR/gaeF5XqzmhJJ6BWqxu0z4WeS7r49spu5lRhlgZUeLIM2VRIrqAMT65vOqHg6LefFD0YDHpkHBESE5IljGQxjOPj9DimAGhC0jFI3HpZS7CVOVg2s5jfUyp/yMo/ekOnXhm0FivFbYD9Tgg/DZQcMLKCSg2dEJPh1FRqEZ4YVaNAAeVfSrlY75iK0qDR0O79qcW/6D4jhNidBWCyDJx2vcx96Z24GGJtR2ibmVr5rWxaYdW1KxOHgtbSnG3L3IYvc5u1O2LoWLanK1nPys+uSuHaQPulUVJrDALmNlMbu0+kGE2ru8s2ynNRNkXxSlkxKtcraowS49rYeJYhSJihoXyGVRflJLfVFc1hjGXWnUhcdAtZ3aFTLSZllzIbeBcLS7vnKB824m9UCZvFJzSDh1edUC/0maRab3LBIuY/ahuJy8znkLsy2CNMibk5RQe34MNdddat5qq0aS7NcmS3gXm/Je4rnwJ5zA6BzNgWyFc+ip2gPLrNMm9097FtjgWfncIjGx1G1ks2zDqGH0T2L7B/ILAKGH7pLWKfupNXq32Qf4He4+wgvWT7Gm5D2g3R88srVjfVFXwH4KHXBBfDDcHkpS7duPeGCHZpvXmAXQmepHjzGgPVeHCD8yc3KwTtjsCyLBTwACeJYFQV5o4qCC5KjbBLapMILh3u+5z/nrGnWgT6aZzgj+MiJlEvIhmkWcYGhLIsTZN+vNUimwGjzffRQvim0fh1y8lOv4xaoW+V3v+87B/vlSh9T9d9La52quwke3V+nbay7r6WAjm7sBylvXE6IBk/4gUZH/WzODmiDMgRpFECCU9ZEsWv8pas4SsESP6sZ4JEh54Jnj3UA+fe22NR+A5olg+NPc35nbHn5TrhjY3q7+vd+F7VqvwtYNlBYGH70v7HOdvldTeG5+Aa/8X1PeDKa0yeGngeqQf/EVIMtkgd1hAMnZ99z+1AwabAa+nEuRF7nI78hsbShyuxzWvyYrz23xKtf+aflXZ8yNtX08KIPfWC88HNf9zNNC6JFAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cb3908eb83701350340256d6feaad3f0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment>Ask for Approval from Software Asset Team</comment>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>05b50a7b-89b5-48b7-8c71-9b8d47b28dc2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:38</sys_created_on>
+        <sys_id>cb3908eb83701350340256d6feaad3f2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:38</sys_updated_on>
+        <ui_id>165d86b4-a1a9-45a6-bf4f-23292fa77889</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YX2/aOhTAv0qUZ8p1CElD31BRp033blLp3UtVRcY+AU/GYbbTjov47jtOHKDQ0t6tk1Z1L5V8js/f/I5ter0KFZ1DeBbSxUKXt1TmrFRcWFEqE3ZCFFROO6y1YC7hCzBrhmr57nq1MpZawbrr9Q1u5cIsJF1+fr7FgmqMbUGHZ6uQzYTkGlR4dn3TCQVHF/2k6MFg0COTiJCYkCxhJIthEp+mpzEFQBeSTkDi1stKgsv3aDF2ubin1N7Iyf/2joZeGbQeS81dgv1OCN8sKA6YWUGlgU44p4pTW+pleGZ1hQINlH9ScrnZMRPKotPQ7f1mxH8YPiOEuJ0FYLEMGu1mmfsuNuJiRC0do29mK+23slkpGGZWt4lDQStpz3dlzYZPC1d1Y2LpRLbWpazm6mPTpXDjoP1oKKkMJgELV6nL3RdSjGfl3WWb5YVQdVO8UpaMys2KWqvFpLIun1UIEuboKJ9j14Wa5q67ojbGXObdqcRFt5DlHQY1Yqq6lLnEu9hY2r1A+agWf6ZauCr+QTdovO6EZmnOJTVmWws2Mf9auUyaynwNedMGZ8K0WNghBrgFn+66sxmApktb5A3LNXzNhYX5Id33lU+BPGHHQGZsB+Qrn8VeUh7depnXuvvY1mbBx0bhkY2OI+slW2Ybhh9E9g+wvyGwGhh+6R1iV6sx6FvsZXCOychymkddpLQCY2tS1+tDkJ9B72l2lF6yewy3Ke2n6PnlJavq7gq+B/DIa4L3oy3B5KUO3bj3ighuynr1ADcteJLi7W0M1KDhFudxWdg7qiEYGgM2uAI6D9rdgeNaaOBBUepAYveVwYXxJoec/5yzp0YE+mmc4J/TIiZRLyIZpFnGBoSyLE2TfrwzItsHRlvvo43wQ2Pw66rp3ryMW6Efld7/POwfn5UofUvHfSWu9rrcSA76/GvGyoX7Vwk8o987jtLeJB2QjJ/wgkxO+lmcnFAG5ATSKIGEpyyJ4l9yl2zgKwRI/kPXBImOXRM8e2gGLny0x7LwE1AvH3r21PZ7z56Xm4RX9lR/W/fGl7LS6qeAZUeBhd1D+0MTbJ/X/Rx+BNf4D65vAVdeYfHUPvAyeQ6pR/8RUgx2SB1VEIyaOIeR2wcFmwGvZCPOrTjgdOw31J7+uhK7vCYvxmv/NdH6e/6sdM+HvL01HYw4Uy/4Prj5DpyEK2wfFAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cb3908eb83701350340256d6feaad3f2"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment>Ask for Approval from IT Security</comment>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id>71a7d2ed-22b3-4480-8860-ec585ccd90ff</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:38</sys_created_on>
+        <sys_id>cf3908eb83701350340256d6feaad3f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:38</sys_updated_on>
+        <ui_id>c43c4c21-d844-4b24-b47c-1b7f3bc95ac4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YXU/bPBSA/0qU69I5TRNS7hAVE9P7bhJlu0Eocu2T1pObdP5g66r+9x0nTltaKBtj0hC7QfI5Pp95ju1yvQxLOoPwJKTzuapuqcxZVXJhRFXqsBOiwDrtaa0FfQmfgRl9Wi7eXi+X2lAjWHe1usGtXOi5pItPP28xpwpjG1DhyTJkUyG5gjI8ub7phIKji35S9GAw6JFxREhMSJYwksUwjo/T45gCoAtJxyBx66WV4PI9WIxZzO8olTdy8v+8o1OvDFqPleIuwX4nhG8GSg6YWUGlhk44oyWnplKL8MQoiwIFlH8o5WK9YypKg05Dt/ebFt8xfEYIcTsLwGIZNNr1MvddbMTFkBo6Qt/MWOW3smklGGZWt4lDQa00Z9uyZsOHuau6MTF0LFvrStpZ+b7pUrh20H40lFiNScDcVepy94UUo2n19bLN8lyUdVO8UlaMyvWKGqPE2BqXzzIECTN0lM+w66Kc5K67ojbGXGbdicRFt5DVVwyqxaTsUuYS72Jjafcc5cNa/Ikq4ar4H92g8aoT6oU+k1TrTS3YxPyLdZk0lfka8qYNzoQpMTenGOAWfLqrznoAmi5tkNcsV/AlFwZm+3TfVT4G8pgdApmxLZCvfBY7SXl062Ve6+5iW5sF7xuFRzY6jKyXbJhtGL4X2X/A/oXAKmD4pbeIXS5HoG6xl8EZJiOrSR51kVIL2tSkrlb7IP8EvcfZQXrJ9jHcprSboueXV8zW3RV8B+Ch1wQXww3B5LkO3bj3gghuynrxADcteJTizW0MVKPhBueLq2AEzCphFkG7K3A8CwU8KCoVoGN8TaDUqgl2aRF42vcx/y1fjw0I9NM4wT/HRUyiXkQySLOMDQhlWZom/XhrQDbPi7baB9vgR0bjty0nO9MyaoV+UHq/eNQ/PClR+poOeyuudrrcSPb6/GeGyoX7WArk7MJxlPbG6YBk/IgXZHzUz+LkiDIgR5BGCSQ8ZUkU/5GbZA1fIUDyJ10SJDp0SfDsvhk499EeysJPQL2879FT2+88ep5vEl7YQ/113RqfK6vK3wKWHQQWtg/td02wXV53c3gKrvE/XF8Drtxi8dTA00g9+G+QYrBF6tBCMGzi7EduHxRsCtzKRpwbscfpyG+oPb25Etu8Js/Ga/8l0fp3/qh0z4e8vTUdjDhTz/g+uPkB0TK6sB0UAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cf3908eb83701350340256d6feaad3f3"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=7a3908eb83701350340256d6feaad39a"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=7a3908eb83701350340256d6feaad39a^sys_idNOT IN033908eb83701350340256d6feaad3eb,073908eb83701350340256d6feaad3ec,0b3908eb83701350340256d6feaad3c8,0b3908eb83701350340256d6feaad3e8,0f3908eb83701350340256d6feaad3e9,833908eb83701350340256d6feaad3cd,873908eb83701350340256d6feaad3ce,8b3908eb83701350340256d6feaad3ca,8f3908eb83701350340256d6feaad3cb"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">363908eb83701350340256d6feaad320</block>
+        <comment>If IT Security Rejected</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>14</order>
+        <outputs_assigned/>
+        <parent_ui_id>71a7d2ed-22b3-4480-8860-ec585ccd90ff</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>033908eb83701350340256d6feaad3eb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>634ff2e3-3ef7-44ae-be54-dc6575bdd805</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJn29CDshPfAgcBAqQN0AS5tIGw4sNmS4kqSSVRBf97l5JsB42LpI9jb+KQu5xZzUgdMY2vG+9uzZlzal2R5af7CVFVwPC5I4qTJSETUkEp8ImZiiuvTIXQA+gmYF3HaMooS+IpP6F0SouETgu6YNO4WMi0YKcZMDqDurYGa3LnwYvt9nMTRSm34otgXnDsx5WrNbR3/7gt2yiN61FaDRaVeGHJsvtpq5d6CpnM4ihjaTJPkyhKTmhczNMiTngKgs6xoYZCaDy6ejaLI+PxbR0g562q1uP6aiy92YHG8kAliSZEPHlRcaS8lKCdmJASKg7e2JYsvW0QsAL4daXb/YmNqvzwekp4cuq7CJ2iKJyUAnUxMezul/k44wGW5+ABqTTMN3Y8yjZGMeGGiXAhodF+9RwbDlzXvcq+xEOhd9VGN2X1YRgG2TfYvVJEGockRB2UBu6jEHmzMY8fdywvVNVPZdzUhoHer8Dj7IrGBz4dEVqU2Cgv0QY40Tx4QfXFyKWcrTUuZlKbR7w0+HsGLBCf4WBhdoH4eQ/fgVVBxXtsg8XoBZc7ZlW909ZfTrYT4lq30uDcQSMON//WBIaD4lFbPownlPSNzvDiBzHK2E46ElhdmbVilxVaF2XftO4yWHCeUikTkaZCLigFUYiMcjbPFlnB+UmUkdGqMgIZn7L4uFUhPWLLvAcO0X2ZOvJ6RN5w74uIvBuc/2tGv5OW+JW0jMib4pJl/9Py12kJNAtwiuX9nwPbhQ/WH8ZlHPqFEpoftdCxPN0HTw+s9m+DKYdltwG73P3QwkaLlgupO0CPxn4Nsg/Y9gcIrkJzGgcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3e3908eb83701350340256d6feaad322</block>
+        <comment>End Flow on Security Rejection</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <parent_ui_id>634ff2e3-3ef7-44ae-be54-dc6575bdd805</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>073908eb83701350340256d6feaad3ec</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>853f64d3-88f1-4fac-b337-710d0f445095</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ae3908eb83701350340256d6feaad30c</block>
+        <comment>If Manager Approval is Rejected</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>0b3908eb83701350340256d6feaad3c8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>3e3fbfa7-1261-42ac-93d6-a5707f170a07</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJn26BeduxbkCBAgLQBmiCXNhBWJGWzpUiVpJKogv+9S0m2g8ZF0sexN3HIXc6sZqSOmMbXjXe35tQ5udZk9el+QqQOGD53RHKyImRCNFQCn5jRXHppNEIPoJqAdZ3gQOOYsmlaRNk0TQRMi5N0OU1SkWZpRBclhxnUtTVYkzsPXmy3nxtKE27FF8G84NiPS1craO/+cVu2kQrXo7QaLCrxwpJV99NWL3UJWZlFNGNJPE9iSuOTNCrmSRHFPAGRzrGhgkIoPHr2bBZHxuPbOkDOW6nX4/pqLL3ZgcbyQCWmEyKevNAcKa9KUE5MSAWagze2JStvGwSsAH6tVbs/sZHaD6+ngicnv4vQidJwshSoi4lhd7/MxxkPcHkOHpBKw3xjx6NsYyQTbpgIFyU0yp89x4YD13Wvsi/xUKhdtVFNpT8MwyD7BrtXikjjkISog9LAfRRS3mzM48cdywup+6mMm8owUPsVeJxd0fjApyNCiQob5RXaACeaBy/Ivhi5VLO1wsWsVOYRLw3+ngELxGc4WJhdIH7ew3dgZVDxHttgMXrB5Y5ZWe+09ZeT7YS41p0pcO6gEYebf2sCw0HxqC0fxhNK+kanePGDGGVsJx0JrK7MWrJLjdZF2TetuwwWTERSFiUsongepTGwZcLnkC3Q7tGCAl2Q0aolhTJasui4VSE5Ysu8Bw7RfZk68npE3nDvi4i8G5z/a0a/k5bolbSMyJvikmX/0/LXaQk0C3CS5f2fA9uFD9YfxmUc+oUUih+10LE83QdPD6z2b4NJh2W3Abvc/dDCRouWC6k7QI/Gfg2yD9j2B9vCGpkaBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f63908eb83701350340256d6feaad31b</block>
+        <comment>End Flow on SAM Rejection</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id>9c7fa690-0798-4d2e-9d62-a73f0956505c</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>0b3908eb83701350340256d6feaad3e8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>1c7b9eea-2701-49e6-85f7-f25c078d2526</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3a3908eb83701350340256d6feaad31d</block>
+        <comment>If Urgency is Critical</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <parent_ui_id>3ab546bf-2277-4e54-a095-21f7fddd6b01</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>0f3908eb83701350340256d6feaad3e9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>71a7d2ed-22b3-4480-8860-ec585ccd90ff</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K8jPVZSPppS+oSIkJDakFfGyocixb1prjh1sp5BV/e+7ThyKoBPs43Fv9bHv9TnH9zQ7olvXtM7e6nNrxVqRxdf7CRHKY/h7RwQnC0ImRNEa8BfTigsntEJoS2Xrsd1uBWYrGJwsqaNSr4skMvDQgnWFcFBHW2oELSXYqDVrUKzb77+1cZzxpcFejEpsxoVtJO3u/mVPthGSGwiiGmpQgwNDFrtXW73IM5pXeRLnLEtnWRrH6XyalLOsTFKeUZjOsKGkJUg8unzhwhFjXNd4yDoj1Dqsr0PpagS14Z5KGk8IPDlQHJBERaWFCamp4tRp05GFMy0CBii/UbJ7PrERyg0PU9MnK36A7xTH/mQFqIvBsPu8LILBA1xdoKtIpWWuNeEo22j02w6OcKhoK93yJTYcuGl6lX2J8y8QqrVsa/V5MIM8NxjfE5HWIglovFLPPQipVhv9+GVkeSlU70rYlNo/5LiiDr0rW+f57AhIqLFRUdOmQUeLxuit6IuRSx2tJS6iSupHvNRPdkSZJx6hsTS6RPyih+/CHH3CNliMs2ALy4xoRm395WQ/IbazS0mtPWhEc4uH1jMcFAdtxWCPL+kbnePFWwgy9pMd8ayu9VqwK2UdRdmrzl75ETxN6ClPgadpmU2n83g+n8XA8nnOGD+Lq4qEUa1iWiVnLDk+qjQ7MpZFDxxC+zZy5P2IfODeNxE5GSb/14x+Jy3JO2kJyIfikuf/0/LXafE0S2oFK/pvBrbzf1h/GJdg+qUAyY+O0LE83fuZDt+C8TWYsFh267Gr8VPmNzocOZ+6A/SozXcv+4DtfwJBDAvAFAcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e23908eb83701350340256d6feaad316</block>
+        <comment>If License Type is Licensed</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>3ab546bf-2277-4e54-a095-21f7fddd6b01</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>833908eb83701350340256d6feaad3cd</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>05b50a7b-89b5-48b7-8c71-9b8d47b28dc2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYBnQ5BkK37cAgcBAqQNUAe5tIGwIimbKEUqJOVEFfzvXUq0HSQukj6OvYnD3eXMcFfsiG5c3Th7py+sFWtFFl8fRkQoj+F3RwQjC0JGREHF8YtqxYQTWiG0Bdl4rOtW3GwF5WdLcCD1Ok8iwx8bbl0uHK+iLRgBheQ2khilLM9dW/Pd7lsTx2N2M2AMKzJhawnt/T8vTDdCMsODvBoMqnHckEX3aquXO4eszJI4o+P0fJzGcTqbJMX5uEhSNgY+OceCEgouMXT5wo8TFnk6CFlnhFqH9U1IXe1BbZinksYjwp8dVwwpL0qQlo9IBYqB06YlC2caBAwHdqtke4jYCOWGK6rg2Yof3FeKYx9ZctRF+bB7WObB5QEuL9FapNJQ15gQSjcarbODI4yX0Ei3fIkNAbd1r7JPcf4aQraWTaU+D2aQQ4H9pSLS4EUxXnulnnsQUq42+unLnuWVUL0rYVNqCvKwAofeFY3zfDrCJa+wUF5BXaOjeW30VvTJyKWK1hIXUSn1Ex7qezwC6olHaCxEV4hf9vB9aKZPWAaTsRdsbqkR9V5bfzjZjYht7VKCtUeNaG7+2HiGg+KgLR/s8Sl9oQs8eMuDjN2oI57VjV4Leq2sA5S9au21b8E4K7IYpsVsXmSTWTGd0WkyL2ZsMi3SGaMpCa1axlAmc5qcblUYn2jLvAeO4/t27sj7I/KBc9+MyNnQ+b9m9DvTkrwzLQH50Lhk2f9p+etp8TQLsILm/euB5fwP6w/HJZh+JbhkJ1vo1Dw9+J4OD8L+NqiwmHbnsev9o+Y3Wmw5P3VH6Emb7172Edv9BObUtvoeBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ee3908eb83701350340256d6feaad318</block>
+        <comment>If Software Asset Team Rejected</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id>05b50a7b-89b5-48b7-8c71-9b8d47b28dc2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>873908eb83701350340256d6feaad3ce</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>9c7fa690-0798-4d2e-9d62-a73f0956505c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJn29DDki3fAgcBAqQN0AS5tIGw4sNmS4kqSSVRBf97l5JsB42LpI9jb+KQu5xZzUgd0Y2rG2dv9Zm1clOR1af7CZGVx/C5I5KRFSETUkHJ8YnqikkndYXQA6jGY10XpglbpsV8CiFk03kC6bQQczGN4iiLBCwWy2U2g7o2Gmty68Dx3e5zEwQxM/wLp44z7MekrRW0d/+4Ld1KhetRWg0GlThuyKr7aauXmkEikjBIaBylcRQE0XIeFmlchBGLgc9TbKig4AqPrp/N4sR4XFt7yDojq824vhpLb/agNsxTiYIJ4U+OVwwprwQoyyekhIqB06YlK2caBAwHdl2p9nBiKys3vJ4Snqz8zn2nIPAnBUddlA+7h2U+zniAxTk4QCoNdY0Zj9KtlpTbYSKMC2iUWz/HhgPXda+yL3FQqH21Vk1ZfRiGQQ4N9q8UkcYiCV57pZ77KETcbPXjxz3LC1n1Uxk3laagDitwOLuicZ5PR7jiJTbKS7QBTjT3XpB9MXIpZxuFi5lQ+hEv9f6eAfXEZzhYmF0gft7Dd2CkV/Ee22AxesHmlhpZ77X1l5PdhNjWrhVYe9SIw82/NZ7hoHjUlg/j8SV9ozO8+IGPMnaTjnhWV3oj6WWF1kXZN6297C1IFwLSLAgW2XLOIp6xNIJFLIIsSRN0JhmtKgIQYUbD01aF+IQt8x44Rvdl6sjrEXnDvS8i8m5w/q8Z/U5awlfSMiJvikuS/E/LX6fF0yzASpr3fw5s5z9YfxiXcegXkit20kKn8nTvPT2wOrwNKi2W3Xrscv9D8xstWs6n7gg9avPVyz5iux/+833lGgcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">623908eb83701350340256d6feaad312</block>
+        <comment>End Flow on Manager Rejection</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id>3e3fbfa7-1261-42ac-93d6-a5707f170a07</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>8b3908eb83701350340256d6feaad3ca</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>ee53982e-4b7d-4bed-9618-075f06a2778d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a23908eb83701350340256d6feaad314</block>
+        <comment>If Manager Approval is Approved</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Software Installation Request Workflow">7a3908eb83701350340256d6feaad39a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>8f3908eb83701350340256d6feaad3cb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <ui_id>3ab546bf-2277-4e54-a095-21f7fddd6b01</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K5Of28r5KrRvqAgJiQ1pIF42FN3YTmvNsTPbAbKo/33XSdoi6AT7eNxbfex7fc7xPU1HTOPrxrtbc+acXGuy/HI/IVIHDH93RHKyJGRCNFQCfzGjufTSaIQeQDUB6zrBgcYxZdO0iLJpmgiYFqfpYpqkIs3SiJ6UHGZQ19ZgTe48eLHdfm0oTfiACo79uHS1gvbuH7dlG6m4FaO0Giwq8cKSZfdiq5e6gKzMIpqxJJ4nMaXxaRoV86SIYp6ASOfYUEEhFB5dPfPiiD2+rQPkvJV6Pa6vxtKbHWgsD1RiOiHiyQvNkfKyBOXEhFSgOXhjW7L0tkHACuDXWrX7Exup/fA8FTw5+UOETpSGk6VAXUwMu/tlPno8wOU5eEAqDfONHY+yjZFMuMERLkpolF89x4YD13Wvsi/xUKhdtVFNpT8NZpB9g92TItI4JCHqoDRwH4WUNxvz+HnH8kLq3pVxUxkGar8Cj94VjQ98OiKUqLBRXuGDo6N5eHXZFyOXarZWuJiVyjzipWG+Z8AC8RkaC7MLxM97+A6sDCo+YhssxllwuWNW1jtt/eVkOyGudSsFzh00orn59yYwHBSP2vLBnlDSNzrDix/EKGM76UhgdWXWkl1qHF2UfdO6yzCCCRRZOi/KOD45SUWWAl1kcVTitHM+L2hExlEtKZTRgkXHRxWSI2OZ98Ahuq9TR96OyDvufRWRD8Pk/5rR76QleiMtI/KuuGTZ/7T8dVoCzQKcZHn/5cB24Q/rD+Mymn4hheJHR+hYnu7DTA+s9q/BpMOy24Bd7j5oYaPFkQupO0CPxn4Lsg/Y9if9owrNGgcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=7a3908eb83701350340256d6feaad39a"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=7a3908eb83701350340256d6feaad39a"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_7a3908eb83701350340256d6feaad39a"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_7a3908eb83701350340256d6feaad39a</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>033908eb83701350340256d6feaad3bc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Software Installation Request Automation" source="x_2219730_softwa_0">529204ef83301350340256d6feaad3e9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_7a3908eb83701350340256d6feaad39a</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:37</sys_created_on>
+        <sys_id>cf3908eb83701350340256d6feaad3b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Software Installation Request Automation" source="x_2219730_softwa_0">529204ef83301350340256d6feaad3e9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:37</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_7a3908eb83701350340256d6feaad39a"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_7a3908eb83701350340256d6feaad39a"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>020a8ff776724c1bb86dbc630655a2ae</sys_id>
+        <latest_snapshot>7a3908eb83701350340256d6feaad39a</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=020a8ff776724c1bb86dbc630655a2ae^sys_idNOT INd73948eb83701350340256d6feaad358"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan/>
+        <plan_id>020a8ff776724c1bb86dbc630655a2ae</plan_id>
+        <snapshot>7a3908eb83701350340256d6feaad39a</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d73948eb83701350340256d6feaad358</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:39</sys_updated_on>
+        <trigger display_value="">1f3948eb83701350340256d6feaad34a</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=020a8ff776724c1bb86dbc630655a2ae"/>
+</record_update>

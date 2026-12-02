@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Software Installation Request">5069de428e9743ec86f6f188a4ac2e40</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:49:32</sys_created_on>
+        <sys_id>9db108a6257840269896b5491f54e021</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Software Installation Request</sys_name>
+        <sys_package display_value="Software Installation Request Automation" source="x_2219730_softwa_0">529204ef83301350340256d6feaad3e9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Software Installation Request Automation">529204ef83301350340256d6feaad3e9</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_9db108a6257840269896b5491f54e021</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:49:32</sys_updated_on>
+    </sc_cat_item_catalog>
+</record_update>
